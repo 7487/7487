@@ -1,10 +1,10 @@
 # GitHub Stars 分类索引
 
-更新日期：2026-11-20（Asia/Shanghai）
+更新日期：2026-11-27（Asia/Shanghai）
 
-共收录 **711** 个公开 Star 仓库，分为 **11** 类，其中 **3** 项标记为待复核。每个仓库仅归入一个主分类。
+共收录 **714** 个公开 Star 仓库，分为 **11** 类，其中 **3** 项标记为待复核。每个仓库仅归入一个主分类。
 
-分类基线建立于2026-10-08。本次沿用同一套11类，以仓库ID逐项核对：新增13项，本次公开Stars列表不再出现0项，改名或迁移1项，归档状态变化0项。依据README与仓库内容调整0项主分类，更新3项已有简介，解除0项待复核标记，保留3项待复核。历史更早的分类文件未恢复。
+分类基线建立于2026-10-08。本次沿用同一套11类，以仓库ID逐项核对：新增3项，本次公开Stars列表不再出现0项，改名或迁移1项，归档状态变化0项。依据README与仓库内容调整0项主分类，更新2项已有简介，解除0项待复核标记，保留3项待复核。历史更早的分类文件未恢复。
 
 范围与方法：以 [GitHub 公开 Stars API](https://api.github.com/users/7487/starred?per_page=100) 的分页结果为准，根据仓库名称、公开描述、主题标签及部分 README 判断主要用途。公开 API 不包含不可公开读取的 Star 仓库。分类和简介用于导航，不代表安全性、质量或合规背书。
 
@@ -13,11 +13,11 @@
 ## 分类导航
 
 - [Agent框架与自动化](#agents)：73 项
-- [AI编程与开发工具](#coding)：114 项
-- [模型训练与推理](#models)：52 项
+- [AI编程与开发工具](#coding)：115 项
+- [模型训练与推理](#models)：53 项
 - [检索、记忆与数据](#retrieval)：48 项
 - [图像、视频与语音](#media)：86 项
-- [AI应用与效率工具](#apps)：101 项
+- [AI应用与效率工具](#apps)：102 项
 - [后端、云与基础设施](#backend)：47 项
 - [前端、设计与客户端](#frontend)：28 项
 - [网络、安全与逆向](#security)：50 项
@@ -112,7 +112,7 @@
 
 编程助手、代码审查、测试、代码理解及开发工作流。
 
-共 114 项。
+共 115 项。
 
 - [abhigyanpatwari/GitNexus](https://github.com/abhigyanpatwari/GitNexus)：无需独立服务器的代码智能分析引擎
 - [abi/screenshot-to-code](https://github.com/abi/screenshot-to-code)：将界面截图转换为 HTML、React 或 Vue 代码的工具
@@ -155,6 +155,7 @@
 - [dotnet/skills](https://github.com/dotnet/skills)：辅助代理开发 .NET 与 C# 项目的技能集
 - [e2e-inc/e2e](https://github.com/e2e-inc/e2e)：面向网页与移动应用的端到端测试框架
 - [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything)：将代码库转为可搜索、浏览和提问的交互知识图谱
+- [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything)：定位程序性能热点，辅助编程智能体将热点函数移植到 Rust 并验证行为一致的优化工具
 - [EvoMap/evolver-codex-plugin](https://github.com/EvoMap/evolver-codex-plugin)：为Codex桌面端提供自我演进工作流与MCP桥接的插件
 - [eze-is/web-access](https://github.com/eze-is/web-access)：为 Claude Code 提供多通道联网与浏览器能力的技能
 - [firecrawl/open-lovable](https://github.com/firecrawl/open-lovable)：将网站克隆并重建为现代 React 应用的工具
@@ -234,7 +235,7 @@
 
 模型、训练与微调、推理引擎、评测、算子与性能优化。
 
-共 52 项。
+共 53 项。
 
 - [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)：根据本机硬件判断模型运行适配性的命令行工具
 - [antirez/ds4](https://github.com/antirez/ds4)：面向多种图形计算后端的 DeepSeek 本地推理引擎
@@ -264,7 +265,7 @@
 - [LeeSinLiang/microGPT](https://github.com/LeeSinLiang/microGPT)：从零实现且便于修改的轻量 GPT 模型
 - [LingmaTongyi/Codev-Bench](https://github.com/LingmaTongyi/Codev-Bench)：面向真实代码仓库与开发者意图的代码补全评测框架
 - [lyogavin/airllm](https://github.com/lyogavin/airllm)：支持以较低显存执行大语言模型推理的项目
-- [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)：面向本机硬件自动编译并调优内核的模型推理引擎
+- [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)：结合 GPU、内存与固态硬盘运行开放模型，并针对本机硬件优化的推理引擎
 - [marcelroed/gigatoken](https://github.com/marcelroed/gigatoken)：面向语言模型的高速文本分词工具
 - [MaYiding/OracleProto](https://github.com/MaYiding/OracleProto)：结合固定题集与时间受限检索评估语言模型预测
 - [meta-llama/llama](https://github.com/meta-llama/llama)：提供 Llama 系列模型推理代码的官方仓库
@@ -279,6 +280,7 @@
 - [NVIDIA/Megatron-LM](https://github.com/NVIDIA/Megatron-LM)：面向大规模 Transformer 训练的研究框架
 - [ollama/ollama](https://github.com/ollama/ollama)：用于本地运行与管理多种大语言模型的工具
 - [open-compass/opencompass](https://github.com/open-compass/opencompass)：覆盖多种模型与知识、推理等任务的大模型评测平台
+- [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino)：优化深度学习模型并在 CPU、GPU 与 NPU 等硬件上部署推理的 OpenVINO 工具包
 - [p-e-w/heretic](https://github.com/p-e-w/heretic)：无需重新训练即可调整语言模型拒答、迎合等行为的权重修改工具
 - [raullenchai/Rapid-MLX](https://github.com/raullenchai/Rapid-MLX)：面向苹果芯片并兼容多种接口的本地语言模型服务
 - [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos)：面向金融市场数据建模的基础模型项目
@@ -444,7 +446,7 @@
 
 面向使用者的AI应用、个人助理、办公与效率工具。
 
-共 101 项。
+共 102 项。
 
 - [027xiguapi/code-box](https://github.com/027xiguapi/code-box)：辅助博客文章导出、代码复制与页面清理的插件
 - [77AutumN/Intel_Briefing](https://github.com/77AutumN/Intel_Briefing)：跟踪科技热点、产品趋势和学术进展的情报聚合系统
@@ -507,6 +509,7 @@
 - [markwhitey/xianyuautoagent](https://github.com/markwhitey/xianyuautoagent)：支持智能议价、多专家协作与上下文对话的闲鱼客服
 - [mekos2772/ios-location-spoofer](https://github.com/mekos2772/ios-location-spoofer)：无需越狱即可模拟iOS定位的独立应用
 - [microsoft/PowerToys](https://github.com/microsoft/PowerToys)：用于提升Windows效率与个性化配置的实用工具集合
+- [mikubaka88/CCFA-Skills](https://github.com/mikubaka88/CCFA-Skills)：围绕科研论证提供文献检索、实验、论文写作、绘图、审阅与投稿检查的智能体技能集
 - [moeru-ai/airi](https://github.com/moeru-ai/airi)：支持实时语音聊天与游戏互动的自托管虚拟伙伴
 - [Mxucc/xianyu-super-butler](https://github.com/Mxucc/xianyu-super-butler)：基于闲鱼自动回复项目扩展并重构前端的管理工具
 - [nautechsystems/nautilus_trader](https://github.com/nautechsystems/nautilus_trader)：采用事件驱动架构的Rust原生交易引擎
@@ -556,6 +559,7 @@
 共 47 项。
 
 - [agent-substrate/substrate](https://github.com/agent-substrate/substrate)：基于Kubernetes管理智能体沙箱及其生命周期的运行系统
+- [ai-openshell/openshell](https://github.com/ai-openshell/openshell)：面向自主AI智能体的安全私有运行环境
 - [apache/brpc](https://github.com/apache/brpc)：面向搜索、存储等高性能系统的 C++ RPC 框架
 - [apple/container](https://github.com/apple/container)：通过轻量虚拟机在 Mac 上创建和运行 Linux 容器
 - [aws/agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws)：辅助代理开发 AWS 服务的官方工具与技能集
@@ -580,7 +584,6 @@
 - [logto-io/logto](https://github.com/logto-io/logto)：支持多租户、单点登录与角色控制的身份基础设施
 - [microsoft/pai](https://github.com/microsoft/pai)：面向AI工作负载的资源调度与集群管理平台（已归档）
 - [mxsm/rocketmq-rust](https://github.com/mxsm/rocketmq-rust)：以Rust实现RocketMQ消息系统并提供智能体与MCP能力
-- [NVIDIA/OpenShell](https://github.com/NVIDIA/OpenShell)：面向自主AI智能体的安全私有运行环境
 - [oblien/openship](https://github.com/oblien/openship)：用于自托管应用部署的平台
 - [omacom/omarchy](https://github.com/omacom/omarchy)：提供预设桌面体验的Linux系统项目
 - [opensandbox-group/OpenSandbox](https://github.com/opensandbox-group/OpenSandbox)：面向智能体运行环境的可扩展沙箱基础设施
@@ -717,7 +720,7 @@
 - [ashishpatel26/500-AI-Agents-Projects](https://github.com/ashishpatel26/500-AI-Agents-Projects)：按行业收集人工智能代理案例与开源项目链接
 - [aws-samples/aws-mlu-explain](https://github.com/aws-samples/aws-mlu-explain)：通过可视化交互文章讲解机器学习概念的项目（已归档）
 - [bozhouDev/codex-orange-book](https://github.com/bozhouDev/codex-orange-book)：覆盖安装与实战案例的非官方 Codex 指南
-- [byoungd/up](https://github.com/byoungd/up)：涵盖英语、AI协作与项目实践的中英双语学习指南
+- [byoungd/up](https://github.com/byoungd/up)：结合人生恢复、英语学习、AI 使用与实践工作表的中英双语终身学习书稿
 - [ByteByteGoHq/system-design-101](https://github.com/ByteByteGoHq/system-design-101)：以图示和简明解释介绍系统设计与面试知识的资料
 - [chrislgarry/Apollo-11](https://github.com/chrislgarry/Apollo-11)：阿波罗十一号指令舱与登月舱导航计算机源码
 - [cinience/aliway-skills](https://github.com/cinience/aliway-skills)：将职场惯用表达转化为人类与智能体执行语言的文档库
