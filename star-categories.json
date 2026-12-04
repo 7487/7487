@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "owner": "7487",
-  "generated_at": "2026-11-27T17:05:06+08:00",
+  "generated_at": "2026-12-04T17:06:29+08:00",
   "timezone": "Asia/Shanghai",
   "scope": "public_starred_repositories",
   "source": "https://api.github.com/users/7487/starred?per_page=100",
-  "count": 714,
+  "count": 718,
   "fresh_baseline": false,
   "previous_category_scheme_recovered": false,
   "classification_basis": "Repository name, public description, topics, and selected public README checks; one primary category per repository.",
@@ -39,25 +39,25 @@
       "id": "media",
       "name_zh": "图像、视频与语音",
       "description_zh": "图像生成、视频制作、语音识别与合成、多模态媒体处理。",
-      "count": 86
+      "count": 85
     },
     {
       "id": "apps",
       "name_zh": "AI应用与效率工具",
       "description_zh": "面向使用者的AI应用、个人助理、办公与效率工具。",
-      "count": 102
+      "count": 103
     },
     {
       "id": "backend",
       "name_zh": "后端、云与基础设施",
       "description_zh": "后端框架、数据库、云平台、部署、运维及分布式系统。",
-      "count": 47
+      "count": 48
     },
     {
       "id": "frontend",
       "name_zh": "前端、设计与客户端",
       "description_zh": "界面、设计系统、可视化、客户端开发与交互工具。",
-      "count": 28
+      "count": 29
     },
     {
       "id": "security",
@@ -69,13 +69,13 @@
       "id": "learning",
       "name_zh": "学习、教程与资料",
       "description_zh": "课程、教程、书籍、资源清单、面试与工程知识。",
-      "count": 77
+      "count": 78
     },
     {
       "id": "life",
       "name_zh": "生活、娱乐与其他",
       "description_zh": "生活信息、娱乐、游戏及其他非核心技术用途。",
-      "count": 35
+      "count": 36
     }
   ]
 ,
@@ -100,6 +100,7 @@
     {"id":892815,"full_name":"achillean/shodan-python","url":"https://github.com/achillean/shodan-python","category":"security","summary_zh":"用于访问Shodan服务的官方Python客户端库","language":"Python","archived":false,"needs_review":false},
     {"id":197814629,"full_name":"actions/checkout","url":"https://github.com/actions/checkout","category":"coding","summary_zh":"在自动化工作流中检出代码仓库的操作组件","language":"TypeScript","archived":false,"needs_review":false},
     {"id":1158722119,"full_name":"addyosmani/agent-skills","url":"https://github.com/addyosmani/agent-skills","category":"coding","summary_zh":"面向人工智能编程代理的工程实践技能集","language":"JavaScript","archived":false,"needs_review":false},
+    {"id":1136782037,"needs_review":false,"full_name":"addyosmani/web-quality-skills","url":"https://github.com/addyosmani/web-quality-skills","language":"Shell","archived":false,"category":"frontend","summary_zh":"基于 Lighthouse 与浏览器测量优化网页性能、无障碍和搜索可见性的智能体技能集"},
     {"id":1136590548,"full_name":"affaan-m/ECC","url":"https://github.com/affaan-m/ECC","category":"coding","summary_zh":"面向多种 AI 编程工具的技能、记忆与执行优化系统","language":"JavaScript","archived":false,"needs_review":false},
     {"id":979392131,"needs_review":false,"full_name":"ag-ui-protocol/ag-ui","url":"https://github.com/ag-ui-protocol/ag-ui","language":"TypeScript","archived":false,"category":"frontend","summary_zh":"连接智能体与前端应用、支持用户交互的 AG-UI 协议与工具"},
     {"id":162279822,"full_name":"agalwood/Motrix","url":"https://github.com/agalwood/Motrix","category":"apps","summary_zh":"支持多种下载协议与种子任务的跨平台下载管理器","language":"TypeScript","archived":false,"needs_review":false},
@@ -125,7 +126,7 @@
     {"id":1144520675,"full_name":"Alishahryar1/free-claude-code","url":"https://github.com/Alishahryar1/free-claude-code","category":"coding","summary_zh":"为多种编程代理提供多模型接入与浏览器会话支持","language":"Python","archived":false,"needs_review":false},
     {"id":858798469,"full_name":"allenai/olmocr","url":"https://github.com/allenai/olmocr","category":"retrieval","summary_zh":"将 PDF 内容线性化以构建语言模型训练数据","language":"Python","archived":false,"needs_review":false},
     {"id":1142556666,"full_name":"alsk1992/CloddsBot","url":"https://github.com/alsk1992/CloddsBot","category":"apps","summary_zh":"面向多种交易市场、支持自主执行与风险管理的AI交易智能体","language":"TypeScript","archived":false,"needs_review":false},
-    {"id":1084806666,"full_name":"andreknieriem/open-headunit","url":"https://github.com/andreknieriem/open-headunit","category":"frontend","summary_zh":"用于显示 Android Auto 界面的车机应用","language":"Kotlin","archived":false,"needs_review":false},
+    {"id":1084806666,"full_name":"andreknieriem/open-headunit","url":"https://github.com/andreknieriem/open-headunit","category":"frontend","summary_zh":"将 Android 设备作为 Android Auto 接收端，并提供实验性 Apple CarPlay 支持的车机应用","language":"Kotlin","archived":false,"needs_review":false},
     {"id":1435695423,"needs_review":false,"full_name":"anhao/ai-pose-gallery-zh","url":"https://github.com/anhao/ai-pose-gallery-zh","language":"TypeScript","archived":false,"category":"media","summary_zh":"提供中文标注的 AI 创作姿势参考图片与静态图库"},
     {"id":638513786,"full_name":"Anil-matcha/Open-Generative-AI","url":"https://github.com/Anil-matcha/Open-Generative-AI","category":"media","summary_zh":"整合多种生成模型的自托管图像与视频工作室","language":"JavaScript","archived":false,"needs_review":false},
     {"id":645381450,"full_name":"Anil-matcha/suparagent","url":"https://github.com/Anil-matcha/suparagent","category":"agents","summary_zh":"可自托管的智能体工作区，集成聊天、连接器与审批","language":"Python","archived":false,"needs_review":false},
@@ -243,6 +244,7 @@
     {"id":132129752,"full_name":"data-privacy-stack/presidio","url":"https://github.com/data-privacy-stack/presidio","category":"security","summary_zh":"检测、遮盖与匿名化文本及图像中敏感信息","language":"Python","archived":false,"needs_review":false},
     {"id":720853375,"full_name":"DataExpert-io/data-engineer-handbook","url":"https://github.com/DataExpert-io/data-engineer-handbook","category":"learning","summary_zh":"汇集数据工程知识、工具与课程链接的学习手册","language":"Jupyter Notebook","archived":false,"needs_review":false},
     {"id":1212068500,"full_name":"datascale-ai/opentalking","url":"https://github.com/datascale-ai/opentalking","category":"media","summary_zh":"支持实时对话、私有部署与模型替换的数字人框架","language":"Python","archived":false,"needs_review":false},
+    {"id":1223440125,"needs_review":false,"full_name":"datawhalechina/dive-into-embodied-ai","url":"https://github.com/datawhalechina/dive-into-embodied-ai","language":"Python","archived":false,"category":"learning","summary_zh":"串联机器人感知、决策、控制、仿真与真机实践的具身智能开源教程"},
     {"id":1013480284,"full_name":"davila7/claude-code-templates","url":"https://github.com/davila7/claude-code-templates","category":"coding","summary_zh":"用于配置和监控Claude Code的命令行工具","language":"Python","archived":false,"needs_review":false},
     {"id":1206390571,"full_name":"debpalash/VoiceStudio","url":"https://github.com/debpalash/VoiceStudio","category":"media","summary_zh":"支持声音克隆、配音与转写的本地语音工作室","language":"Python","archived":false,"needs_review":false},
     {"id":1179074781,"full_name":"deepcoldy/botmux","url":"https://github.com/deepcoldy/botmux","category":"coding","summary_zh":"将飞书会话接入多种编程代理命令行工具","language":"TypeScript","archived":false,"needs_review":false},
@@ -289,7 +291,8 @@
     {"id":543716408,"needs_review":false,"full_name":"exposir/supernatural_tianya","url":"https://github.com/exposir/supernatural_tianya","language":null,"archived":false,"category":"life","summary_zh":"保存天涯帖子《中国有没有调查异事件的官方机构？》的阅读资料"},
     {"id":1184985738,"full_name":"eze-is/web-access","url":"https://github.com/eze-is/web-access","category":"coding","summary_zh":"为 Claude Code 提供多通道联网与浏览器能力的技能","language":"JavaScript","archived":false,"needs_review":false},
     {"id":574523116,"full_name":"f/prompts.chat","url":"https://github.com/f/prompts.chat","category":"learning","summary_zh":"支持分享、发现、收藏与自托管的社区提示词库","language":"MDX","archived":false,"needs_review":false},
-    {"id":917979862,"full_name":"Faceplugin-ltd/Open-Source-Face-Recognition-SDK","url":"https://github.com/Faceplugin-ltd/Open-Source-Face-Recognition-SDK","category":"media","summary_zh":"提供人脸检测、识别、活体判断与特征提取的工具包","language":"Python","archived":false,"needs_review":false},
+    {"id":917979862,"full_name":"Faceplugin-ltd/Open-Source-Face-Recognition-SDK","url":"https://github.com/Faceplugin-ltd/Open-Source-Face-Recognition-SDK","category":"media","summary_zh":"在本地提供人脸检测、关键点、特征提取与相似度比对的识别工具包","language":"Python","archived":false,"needs_review":false},
+    {"id":1275653543,"needs_review":false,"full_name":"fancydirty/mediary-scout","url":"https://github.com/fancydirty/mediary-scout","language":"TypeScript","archived":false,"category":"life","summary_zh":"通过智能体自动追更影视、整理多网盘媒体库并提供播放器接入的自托管工具"},
     {"id":160919119,"needs_review":false,"full_name":"fastapi/fastapi","url":"https://github.com/fastapi/fastapi","language":"Python","archived":false,"category":"backend","summary_zh":"基于 Python 类型提示构建 Web API 的 FastAPI 框架"},
     {"id":145553672,"full_name":"fighting41love/funNLP","url":"https://github.com/fighting41love/funNLP","category":"learning","summary_zh":"汇集中文自然语言处理语料、工具、模型与教程的资源库","language":"Python","archived":false,"needs_review":false},
     {"id":992618258,"full_name":"filliptm/ComfyUI_Fill-ChatterBox","url":"https://github.com/filliptm/ComfyUI_Fill-ChatterBox","category":"media","summary_zh":"为 ComfyUI 提供语音合成和声音克隆的扩展","language":"Python","archived":false,"needs_review":false},
@@ -341,15 +344,16 @@
     {"id":695864515,"full_name":"hacksider/Deep-Live-Cam","url":"https://github.com/hacksider/Deep-Live-Cam","category":"media","summary_zh":"基于单张图片进行实时换脸和视频生成的工具","language":"Python","archived":false,"needs_review":false},
     {"id":1204004374,"full_name":"handsomestWei/patent-disclosure-skill","url":"https://github.com/handsomestWei/patent-disclosure-skill","category":"apps","summary_zh":"辅助中国专利挖掘、交底书编写与审查答复的技能","language":"Python","archived":false,"needs_review":false},
     {"id":1289876891,"full_name":"haradakashiwa/ternssh","url":"https://github.com/haradakashiwa/ternssh","category":"backend","summary_zh":"可部署在Cloudflare Workers上的网页SSH工具","language":"TypeScript","archived":false,"needs_review":false},
-    {"id":1255237198,"full_name":"HarnessMD/munder-difflin","url":"https://github.com/HarnessMD/munder-difflin","category":"agents","summary_zh":"在本机或沙箱运行多种编程智能体团队的工作区","language":"TypeScript","archived":false,"needs_review":false},
+    {"id":1255237198,"full_name":"HarnessMD/munder-difflin","url":"https://github.com/HarnessMD/munder-difflin","category":"agents","summary_zh":"在本机或沙箱运行多种编程智能体团队的工作区","language":"JavaScript","archived":false,"needs_review":false},
     {"id":770153867,"full_name":"harry0703/MoneyPrinterTurbo","url":"https://github.com/harry0703/MoneyPrinterTurbo","category":"media","summary_zh":"依据主题或关键词自动生成短视频的 AI 工作流","language":"Python","archived":false,"needs_review":false},
     {"id":1163168741,"full_name":"harshkedia177/axon","url":"https://github.com/harshkedia177/axon","category":"coding","summary_zh":"将代码库建立为知识图谱并通过MCP及命令行查询的工具","language":"Python","archived":false,"needs_review":false},
     {"id":1184892122,"full_name":"hasaneyldrm/exercises-dataset","url":"https://github.com/hasaneyldrm/exercises-dataset","category":"retrieval","summary_zh":"包含动作演示、肌群器械与多语言说明的健身数据集","language":"HTML","archived":false,"needs_review":false},
     {"id":1129940957,"full_name":"headroomlabs-ai/headroom","url":"https://github.com/headroomlabs-ai/headroom","category":"retrieval","summary_zh":"在送入语言模型前压缩工具输出与检索上下文","language":"Python","archived":false,"needs_review":false},
     {"id":1348410551,"full_name":"HEJustinSun/my-girlfriend-jingtian-latex","url":"https://github.com/HEJustinSun/my-girlfriend-jingtian-latex","category":"life","summary_zh":"名为《我的女友景甜》的XeLaTeX排版工程","language":"TeX","archived":false,"needs_review":false},
-    {"id":1149023093,"full_name":"HenryNdubuaku/maths-cs-ai-compendium","url":"https://github.com/HenryNdubuaku/maths-cs-ai-compendium","category":"learning","summary_zh":"涵盖数学、计算机与机器学习的直觉式教材","language":"TypeScript","archived":false,"needs_review":false},
+    {"id":1149023093,"full_name":"HenryNdubuaku/intelligent-systems-compendium","url":"https://github.com/HenryNdubuaku/intelligent-systems-compendium","category":"learning","summary_zh":"涵盖数学、计算机与机器学习的直觉式教材","language":"Cuda","archived":false,"needs_review":false},
     {"id":1177402105,"full_name":"heygen-com/hyperframes","url":"https://github.com/heygen-com/hyperframes","category":"media","summary_zh":"将 HTML、CSS 与媒体渲染为视频，并提供智能体技能与桌面编辑应用的框架","language":"TypeScript","archived":false,"needs_review":false},
     {"id":134999697,"full_name":"higgsfield-ai/higgsfield","url":"https://github.com/higgsfield-ai/higgsfield","category":"models","summary_zh":"面向大规模模型训练的GPU编排与机器学习框架","language":"Jupyter Notebook","archived":true,"needs_review":false},
+    {"id":1086419061,"full_name":"hindsightai/hindsight","url":"https://github.com/hindsightai/hindsight","category":"retrieval","summary_zh":"面向智能体、可持续学习的记忆系统","language":"Python","archived":false,"needs_review":false},
     {"id":1410177931,"full_name":"Hinln/ARTEX","url":"https://github.com/Hinln/ARTEX","category":"security","summary_zh":"基于Go与Next.js的AI自主渗透测试系统源码备份","language":"Go","archived":false,"needs_review":false},
     {"id":1331728719,"full_name":"Hisn00w/ASu-skills","url":"https://github.com/Hisn00w/ASu-skills","category":"apps","summary_zh":"涵盖简历优化、岗位投递、面试与开发效率的AI技能集合","language":"HTML","archived":false,"needs_review":false},
     {"id":646410686,"full_name":"hiyouga/LlamaFactory","url":"https://github.com/hiyouga/LlamaFactory","category":"models","summary_zh":"支持多种语言与视觉语言模型的统一高效微调框架","language":"Python","archived":false,"needs_review":false},
@@ -509,6 +513,7 @@
     {"id":634043200,"full_name":"modular/modular","url":"https://github.com/modular/modular","category":"models","summary_zh":"包含MAX与Mojo语言的AI计算平台","language":"Mojo","archived":false,"needs_review":false},
     {"id":896924279,"full_name":"moeru-ai/airi","url":"https://github.com/moeru-ai/airi","category":"apps","summary_zh":"支持实时语音聊天与游戏互动的自托管虚拟伙伴","language":"TypeScript","archived":false,"needs_review":false},
     {"id":1209966933,"full_name":"morluto/rea","url":"https://github.com/morluto/rea","category":"security","summary_zh":"利用智能体分析应用行为及原生二进制的逆向工具","language":"TypeScript","archived":false,"needs_review":false},
+    {"id":1132245243,"needs_review":false,"full_name":"MrFadiAi/Polymarket-bot","url":"https://github.com/MrFadiAi/Polymarket-bot","language":"TypeScript","archived":false,"category":"apps","summary_zh":"提供多策略执行与回测功能的 Polymarket 自动交易机器人"},
     {"id":1075372545,"full_name":"msitarzewski/agency-agents","url":"https://github.com/msitarzewski/agency-agents","category":"agents","summary_zh":"覆盖开发、设计和社区等角色的专业智能体集合","language":"Shell","archived":false,"needs_review":false},
     {"id":330052783,"full_name":"mubeng/mubeng","url":"https://github.com/mubeng/mubeng","category":"security","summary_zh":"用于代理可用性检测与IP轮换的工具","language":"Go","archived":false,"needs_review":false},
     {"id":1166506614,"full_name":"mukul975/Anthropic-Cybersecurity-Skills","url":"https://github.com/mukul975/Anthropic-Cybersecurity-Skills","category":"security","summary_zh":"按安全框架组织的网络安全代理技能集合","language":"Python","archived":false,"needs_review":false},
@@ -528,6 +533,7 @@
     {"id":1176340473,"full_name":"NawfalMotii79/PLFM_RADAR","url":"https://github.com/NawfalMotii79/PLFM_RADAR","category":"life","summary_zh":"开源低成本10.5GHz相控阵雷达系统","language":"PLSQL","archived":false,"needs_review":false},
     {"id":663171037,"full_name":"nelson-liu/lost-in-the-middle","url":"https://github.com/nelson-liu/lost-in-the-middle","category":"models","summary_zh":"研究语言模型长上下文使用方式的代码与数据","language":"Python","archived":false,"needs_review":false},
     {"id":1219085868,"full_name":"nexu-io/auto-github-contributor","url":"https://github.com/nexu-io/auto-github-contributor","category":"coding","summary_zh":"辅助选择任务、开发验证并提交开源贡献的代理技能","language":"Shell","archived":false,"needs_review":false},
+    {"id":37912398,"needs_review":false,"full_name":"nginx/nginx","url":"https://github.com/nginx/nginx","language":"C","archived":false,"category":"backend","summary_zh":"提供 Web 服务、反向代理、负载均衡与内容缓存的 NGINX 开源服务器"},
     {"id":1192378543,"full_name":"nicedreamzapp/claude-code-local","url":"https://github.com/nicedreamzapp/claude-code-local","category":"models","summary_zh":"在苹果芯片本地提供兼容编程代理的语言模型服务","language":"Python","archived":false,"needs_review":false},
     {"id":251396732,"full_name":"niedev/RTranslator","url":"https://github.com/niedev/RTranslator","category":"apps","summary_zh":"在 Android 本地运行的实时翻译应用","language":"Java","archived":false,"needs_review":false},
     {"id":1385946301,"full_name":"Niko1221/Strata","url":"https://github.com/Niko1221/Strata","category":"models","summary_zh":"在消费级硬件运行Qwen模型并提供本地兼容接口的引擎","language":"C++","archived":false,"needs_review":false},
@@ -579,7 +585,7 @@
     {"id":953683578,"full_name":"oraios/serena","url":"https://github.com/oraios/serena","category":"coding","summary_zh":"为编程智能体提供语义代码检索与编辑的MCP工具集","language":"Python","archived":false,"needs_review":false},
     {"id":1127110039,"full_name":"OthmanAdi/planning-with-files","url":"https://github.com/OthmanAdi/planning-with-files","category":"coding","summary_zh":"为编程智能体提供文件化计划、恢复和完成检查的技能","language":"Shell","archived":false,"needs_review":false},
     {"id":357728969,"full_name":"oven-sh/bun","url":"https://github.com/oven-sh/bun","category":"backend","summary_zh":"整合 JavaScript 运行时、打包、测试和包管理的工具链","language":"Rust","archived":false,"needs_review":false},
-    {"id":1061041576,"needs_review":false,"full_name":"p-e-w/heretic","url":"https://github.com/p-e-w/heretic","language":"Python","archived":false,"category":"models","summary_zh":"无需重新训练即可调整语言模型拒答、迎合等行为的权重修改工具"},
+    {"id":1061041576,"needs_review":false,"full_name":"p-e-w/heretic","url":"https://github.com/p-e-w/heretic","language":"Python","archived":true,"category":"models","summary_zh":"无需重新训练即可调整语言模型拒答、迎合等行为的权重修改工具"},
     {"id":1203468533,"full_name":"palmier-io/palmier-pro","url":"https://github.com/palmier-io/palmier-pro","category":"media","summary_zh":"面向人工智能工作流的 macOS 视频编辑器","language":"Swift","archived":false,"needs_review":false},
     {"id":1165277268,"full_name":"Panniantong/Agent-Reach","url":"https://github.com/Panniantong/Agent-Reach","category":"retrieval","summary_zh":"为代理统一读取与搜索多个互联网内容平台","language":"Python","archived":false,"needs_review":false},
     {"id":1170821064,"full_name":"paperclipai/paperclip","url":"https://github.com/paperclipai/paperclip","category":"agents","summary_zh":"用于工作场景中管理智能体的开源应用","language":"TypeScript","archived":false,"needs_review":false},
@@ -611,7 +617,7 @@
     {"id":1425379596,"needs_review":false,"full_name":"QERSSD/HowToAvoidScams","url":"https://github.com/QERSSD/HowToAvoidScams","language":"HTML","archived":false,"category":"life","summary_zh":"整理常见骗局、案例和生活自查清单的中文防骗指南"},
     {"id":433687789,"full_name":"qianguyihao/duku-list","url":"https://github.com/qianguyihao/duku-list","category":"life","summary_zh":"整理读库历年期刊目录与内容简介以便检索","language":null,"archived":false,"needs_review":false},
     {"id":40759452,"full_name":"QingdaoU/OnlineJudge","url":"https://github.com/QingdaoU/OnlineJudge","category":"learning","summary_zh":"基于 Vue、Django 与 Docker 的在线程序评测系统","language":"Python","archived":false,"needs_review":false},
-    {"id":1359963149,"full_name":"qingjian-team/qingjian","url":"https://github.com/qingjian-team/qingjian","category":"apps","summary_zh":"用Rust编写、在候选词旁显示外语译词的拼音输入法","language":"Rust","archived":false,"needs_review":false},
+    {"id":1359963149,"full_name":"qingjian-team/qingjian","url":"https://github.com/qingjian-team/qingjian","category":"apps","summary_zh":"支持拼音、双拼与五笔，在设备上完成整句输入、纠错和学习的跨平台智能输入法","language":"Rust","archived":false,"needs_review":false},
     {"id":1351274581,"full_name":"qunqin24/Pulse","url":"https://github.com/qunqin24/Pulse","category":"coding","summary_zh":"在macOS屏幕边缘监控多种AI编程工具使用额度的应用","language":"Swift","archived":false,"needs_review":false},
     {"id":1211363505,"full_name":"qusong0627/QuantMind","url":"https://github.com/qusong0627/QuantMind","category":"apps","summary_zh":"集成因子挖掘、模型训练、回测与交易的多市场量化平台","language":"Python","archived":false,"needs_review":false},
     {"id":823430322,"full_name":"QwenAudio/CosyVoice","url":"https://github.com/QwenAudio/CosyVoice","category":"media","summary_zh":"支持多语言语音生成、训练、推理与部署的模型","language":"Python","archived":false,"needs_review":false},
@@ -728,14 +734,12 @@
     {"id":1020672081,"full_name":"Usagi-org/ai-goofish-monitor","url":"https://github.com/Usagi-org/ai-goofish-monitor","category":"apps","summary_zh":"结合网页自动化与 AI 的闲鱼商品监控分析系统","language":"Python","archived":false,"needs_review":false},
     {"id":1032808806,"full_name":"usestrix/strix","url":"https://github.com/usestrix/strix","category":"security","summary_zh":"使用人工智能代理发现与修复应用漏洞的测试工具","language":"Python","archived":false,"needs_review":false},
     {"id":617502359,"full_name":"vastsa/PI-Desktop","url":"https://github.com/vastsa/PI-Desktop","category":"coding","summary_zh":"本地优先、支持插件的AI编程智能体桌面应用","language":"TypeScript","archived":false,"needs_review":false},
-    {"id":1086419061,"full_name":"vectorize-io/hindsight","url":"https://github.com/vectorize-io/hindsight","category":"retrieval","summary_zh":"面向智能体、可持续学习的记忆系统","language":"Python","archived":false,"needs_review":false},
     {"id":1203556545,"full_name":"velobase/velobase-harness","url":"https://github.com/velobase/velobase-harness","category":"backend","summary_zh":"为人工智能应用提供计费、支付与部署基础设施","language":"TypeScript","archived":false,"needs_review":false},
     {"id":1132001614,"needs_review":false,"full_name":"vercel-labs/agent-browser","url":"https://github.com/vercel-labs/agent-browser","language":"Rust","archived":false,"category":"agents","summary_zh":"供 AI Agent 操作网页的浏览器自动化命令行工具"},
     {"id":1161958643,"needs_review":false,"full_name":"vercel-labs/agent-desktop","url":"https://github.com/vercel-labs/agent-desktop","language":"Rust","archived":false,"category":"agents","summary_zh":"供 AI Agent 通过命令行操作桌面应用的自动化工具"},
     {"id":1134411737,"full_name":"vercel-labs/json-render","url":"https://github.com/vercel-labs/json-render","category":"frontend","summary_zh":"用于构建生成式用户界面的开源框架","language":"TypeScript","archived":false,"needs_review":false},
     {"id":1134543109,"full_name":"vercel-labs/skills","url":"https://github.com/vercel-labs/skills","category":"agents","summary_zh":"用于安装与管理开放智能体技能的工具","language":"TypeScript","archived":false,"needs_review":false},
     {"id":1184541668,"full_name":"vibe-motion/skills","url":"https://github.com/vibe-motion/skills","category":"media","summary_zh":"用于程序化动画、品牌动效和视频渲染的智能体技能集","language":"HTML","archived":false,"needs_review":false},
-    {"id":1436883149,"needs_review":false,"full_name":"vibe-motion/sound","url":"https://github.com/vibe-motion/sound","language":"Python","archived":false,"category":"media","summary_zh":"为视频制作从 Freesound 搜索、筛选并下载音效的 Claude Code 技能"},
     {"id":896144595,"needs_review":false,"full_name":"virattt/ai-hedge-fund","url":"https://github.com/virattt/ai-hedge-fund","language":"Python","archived":false,"category":"apps","summary_zh":"以多个 AI 投资分析角色开展模拟交易与历史回测的研究应用"},
     {"id":1003043071,"full_name":"vitali87/code-graph-rag","url":"https://github.com/vitali87/code-graph-rag","category":"coding","summary_zh":"以知识图谱和RAG查询、理解及编辑多语言代码库的工具","language":"Python","archived":false,"needs_review":false},
     {"id":599547518,"needs_review":false,"full_name":"vllm-project/vllm","url":"https://github.com/vllm-project/vllm","language":"Python","archived":false,"category":"models","summary_zh":"面向大语言模型的高吞吐、低显存开销推理与服务引擎"},

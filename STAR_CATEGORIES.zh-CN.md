@@ -1,10 +1,10 @@
 # GitHub Stars 分类索引
 
-更新日期：2026-11-27（Asia/Shanghai）
+更新日期：2026-12-04（Asia/Shanghai）
 
-共收录 **714** 个公开 Star 仓库，分为 **11** 类，其中 **3** 项标记为待复核。每个仓库仅归入一个主分类。
+共收录 **718** 个公开 Star 仓库，分为 **11** 类，其中 **3** 项标记为待复核。每个仓库仅归入一个主分类。
 
-分类基线建立于2026-10-08。本次沿用同一套11类，以仓库ID逐项核对：新增3项，本次公开Stars列表不再出现0项，改名或迁移1项，归档状态变化0项。依据README与仓库内容调整0项主分类，更新2项已有简介，解除0项待复核标记，保留3项待复核。历史更早的分类文件未恢复。
+分类基线建立于2026-10-08。本次沿用同一套11类，以仓库ID逐项核对：新增5项，本次公开Stars列表不再出现1项，改名或迁移2项，归档状态变化1项。依据README与仓库内容调整0项主分类，更新3项已有简介，解除0项待复核标记，保留3项待复核。历史更早的分类文件未恢复。
 
 范围与方法：以 [GitHub 公开 Stars API](https://api.github.com/users/7487/starred?per_page=100) 的分页结果为准，根据仓库名称、公开描述、主题标签及部分 README 判断主要用途。公开 API 不包含不可公开读取的 Star 仓库。分类和简介用于导航，不代表安全性、质量或合规背书。
 
@@ -16,13 +16,13 @@
 - [AI编程与开发工具](#coding)：115 项
 - [模型训练与推理](#models)：53 项
 - [检索、记忆与数据](#retrieval)：48 项
-- [图像、视频与语音](#media)：86 项
-- [AI应用与效率工具](#apps)：102 项
-- [后端、云与基础设施](#backend)：47 项
-- [前端、设计与客户端](#frontend)：28 项
+- [图像、视频与语音](#media)：85 项
+- [AI应用与效率工具](#apps)：103 项
+- [后端、云与基础设施](#backend)：48 项
+- [前端、设计与客户端](#frontend)：29 项
 - [网络、安全与逆向](#security)：50 项
-- [学习、教程与资料](#learning)：77 项
-- [生活、娱乐与其他](#life)：35 项
+- [学习、教程与资料](#learning)：78 项
+- [生活、娱乐与其他](#life)：36 项
 
 待复核项在各分类中以“待复核”标出，保留临时归类并说明原因。
 
@@ -281,7 +281,7 @@
 - [ollama/ollama](https://github.com/ollama/ollama)：用于本地运行与管理多种大语言模型的工具
 - [open-compass/opencompass](https://github.com/open-compass/opencompass)：覆盖多种模型与知识、推理等任务的大模型评测平台
 - [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino)：优化深度学习模型并在 CPU、GPU 与 NPU 等硬件上部署推理的 OpenVINO 工具包
-- [p-e-w/heretic](https://github.com/p-e-w/heretic)：无需重新训练即可调整语言模型拒答、迎合等行为的权重修改工具
+- [p-e-w/heretic](https://github.com/p-e-w/heretic)：无需重新训练即可调整语言模型拒答、迎合等行为的权重修改工具（已归档）
 - [raullenchai/Rapid-MLX](https://github.com/raullenchai/Rapid-MLX)：面向苹果芯片并兼容多种接口的本地语言模型服务
 - [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos)：面向金融市场数据建模的基础模型项目
 - [spcl/graph-of-thoughts](https://github.com/spcl/graph-of-thoughts)：通过图结构组织语言模型思考过程的研究实现
@@ -318,6 +318,7 @@
 - [guangxiangdebizi/FinanceMCP](https://github.com/guangxiangdebizi/FinanceMCP)：通过MCP向语言模型提供行情、新闻及统计等金融数据
 - [hasaneyldrm/exercises-dataset](https://github.com/hasaneyldrm/exercises-dataset)：包含动作演示、肌群器械与多语言说明的健身数据集
 - [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom)：在送入语言模型前压缩工具输出与检索上下文
+- [hindsightai/hindsight](https://github.com/hindsightai/hindsight)：面向智能体、可持续学习的记忆系统
 - [holoviz/lumen](https://github.com/holoviz/lumen)：将自然语言转换为SQL、图表、仪表盘及报告的数据智能体框架
 - [infiniflow/ragflow](https://github.com/infiniflow/ragflow)：结合检索增强生成与智能体能力的上下文处理引擎
 - [ItzCrazyKns/Vane](https://github.com/ItzCrazyKns/Vane)：结合 AI 搜索与检索增强生成的开源回答引擎
@@ -340,7 +341,6 @@
 - [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)：记录、压缩并检索 Agent 会话以提供跨会话持久记忆的插件
 - [tongyuantongyu/WebNovelCrawler](https://github.com/tongyuantongyu/WebNovelCrawler)：基于 Python 与 trio 的小说采集和电子书构建工具
 - [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai)：将网页抓取并转换为大模型可用 Markdown 的工具
-- [vectorize-io/hindsight](https://github.com/vectorize-io/hindsight)：面向智能体、可持续学习的记忆系统
 - [volcengine/OpenViking](https://github.com/volcengine/OpenViking)：统一代理记忆、知识检索与技能的上下文数据库
 - [wechat-article/wechat-article-exporter](https://github.com/wechat-article/wechat-article-exporter)：批量导出微信公众号文章、阅读量与评论数据
 - [withmarbleapp/os-taxonomy](https://github.com/withmarbleapp/os-taxonomy)：以 JSON 数据和先修关系图组织小学课程知识点的开放教育数据集
@@ -352,7 +352,7 @@
 
 图像生成、视频制作、语音识别与合成、多模态媒体处理。
 
-共 86 项。
+共 85 项。
 
 - [3b1b/manim](https://github.com/3b1b/manim)：用于制作数学讲解动画的视频动画引擎
 - [abus-aikorea/voice-pro](https://github.com/abus-aikorea/voice-pro)：整合语音合成、声音克隆与音频处理的网页界面
@@ -378,7 +378,7 @@
 - [EasyDarwin/EasyDarwin](https://github.com/EasyDarwin/EasyDarwin)：支持流转发、管理与负载分配的开源视频流服务器
 - [Eikanya/Live2d-model](https://github.com/Eikanya/Live2d-model)：供查阅与使用的 Live2D 模型资源集合
 - [Evolink-AI/awesome-gpt-image-2-API-Prompts](https://github.com/Evolink-AI/awesome-gpt-image-2-API-Prompts)：整理 GPT Image 2 接口资源与图像生成提示词
-- [Faceplugin-ltd/Open-Source-Face-Recognition-SDK](https://github.com/Faceplugin-ltd/Open-Source-Face-Recognition-SDK)：提供人脸检测、识别、活体判断与特征提取的工具包
+- [Faceplugin-ltd/Open-Source-Face-Recognition-SDK](https://github.com/Faceplugin-ltd/Open-Source-Face-Recognition-SDK)：在本地提供人脸检测、关键点、特征提取与相似度比对的识别工具包
 - [filliptm/ComfyUI_Fill-ChatterBox](https://github.com/filliptm/ComfyUI_Fill-ChatterBox)：为 ComfyUI 提供语音合成和声音克隆的扩展
 - [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)：收集图像生成提示词、案例及可复用技能的资料库
 - [guanmo-ai/awesome-ai-motion](https://github.com/guanmo-ai/awesome-ai-motion)：收集动效、创意视频与交互艺术源码及提示词的资源库
@@ -431,7 +431,6 @@
 - [storytold/artcraft](https://github.com/storytold/artcraft)：面向艺术家、设计师与电影制作的图像视频创作工具
 - [supertone-oss-archive/supertonic](https://github.com/supertone-oss-archive/supertonic)：通过 ONNX 在设备本地运行的多语言语音合成工具（已归档）
 - [vibe-motion/skills](https://github.com/vibe-motion/skills)：用于程序化动画、品牌动效和视频渲染的智能体技能集
-- [vibe-motion/sound](https://github.com/vibe-motion/sound)：为视频制作从 Freesound 搜索、筛选并下载音效的 Claude Code 技能
 - [waooAI/waoowaoo](https://github.com/waooAI/waoowaoo)：覆盖分镜与制作流程的智能体影视生产平台
 - [xiaoyaDev/xiaoya-alist](https://github.com/xiaoyaDev/xiaoya-alist)：整合小雅 Alist、Emby 与媒体元数据管理的安装工具
 - [yihui-dev/awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos)：汇集Claude生成视频案例、提示词与复刻演示的项目
@@ -446,7 +445,7 @@
 
 面向使用者的AI应用、个人助理、办公与效率工具。
 
-共 102 项。
+共 103 项。
 
 - [027xiguapi/code-box](https://github.com/027xiguapi/code-box)：辅助博客文章导出、代码复制与页面清理的插件
 - [77AutumN/Intel_Briefing](https://github.com/77AutumN/Intel_Briefing)：跟踪科技热点、产品趋势和学术进展的情报聚合系统
@@ -511,6 +510,7 @@
 - [microsoft/PowerToys](https://github.com/microsoft/PowerToys)：用于提升Windows效率与个性化配置的实用工具集合
 - [mikubaka88/CCFA-Skills](https://github.com/mikubaka88/CCFA-Skills)：围绕科研论证提供文献检索、实验、论文写作、绘图、审阅与投稿检查的智能体技能集
 - [moeru-ai/airi](https://github.com/moeru-ai/airi)：支持实时语音聊天与游戏互动的自托管虚拟伙伴
+- [MrFadiAi/Polymarket-bot](https://github.com/MrFadiAi/Polymarket-bot)：提供多策略执行与回测功能的 Polymarket 自动交易机器人
 - [Mxucc/xianyu-super-butler](https://github.com/Mxucc/xianyu-super-butler)：基于闲鱼自动回复项目扩展并重构前端的管理工具
 - [nautechsystems/nautilus_trader](https://github.com/nautechsystems/nautilus_trader)：采用事件驱动架构的Rust原生交易引擎
 - [niedev/RTranslator](https://github.com/niedev/RTranslator)：在 Android 本地运行的实时翻译应用
@@ -524,7 +524,7 @@
 - [open-webui/open-webui](https://github.com/open-webui/open-webui)：支持 Ollama 与 OpenAI 接口等后端的自托管 AI 界面
 - [peazip/PeaZip](https://github.com/peazip/PeaZip)：支持多种压缩格式、加密及分卷的跨平台文件管理工具
 - [permissionlesstech/bitchat](https://github.com/permissionlesstech/bitchat)：基于蓝牙网状网络进行去中心化通信的聊天应用
-- [qingjian-team/qingjian](https://github.com/qingjian-team/qingjian)：用Rust编写、在候选词旁显示外语译词的拼音输入法
+- [qingjian-team/qingjian](https://github.com/qingjian-team/qingjian)：支持拼音、双拼与五笔，在设备上完成整句输入、纠错和学习的跨平台智能输入法
 - [qusong0627/QuantMind](https://github.com/qusong0627/QuantMind)：集成因子挖掘、模型训练、回测与交易的多市场量化平台
 - [Raphire/Win11Debloat](https://github.com/Raphire/Win11Debloat)：用于清理预装应用与调整Windows设置的PowerShell脚本
 - [rediumvex/viral-hooks-skill](https://github.com/rediumvex/viral-hooks-skill)：为短视频脚本提供开场文案公式的代理技能
@@ -556,7 +556,7 @@
 
 后端框架、数据库、云平台、部署、运维及分布式系统。
 
-共 47 项。
+共 48 项。
 
 - [agent-substrate/substrate](https://github.com/agent-substrate/substrate)：基于Kubernetes管理智能体沙箱及其生命周期的运行系统
 - [ai-openshell/openshell](https://github.com/ai-openshell/openshell)：面向自主AI智能体的安全私有运行环境
@@ -584,6 +584,7 @@
 - [logto-io/logto](https://github.com/logto-io/logto)：支持多租户、单点登录与角色控制的身份基础设施
 - [microsoft/pai](https://github.com/microsoft/pai)：面向AI工作负载的资源调度与集群管理平台（已归档）
 - [mxsm/rocketmq-rust](https://github.com/mxsm/rocketmq-rust)：以Rust实现RocketMQ消息系统并提供智能体与MCP能力
+- [nginx/nginx](https://github.com/nginx/nginx)：提供 Web 服务、反向代理、负载均衡与内容缓存的 NGINX 开源服务器
 - [oblien/openship](https://github.com/oblien/openship)：用于自托管应用部署的平台
 - [omacom/omarchy](https://github.com/omacom/omarchy)：提供预设桌面体验的Linux系统项目
 - [opensandbox-group/OpenSandbox](https://github.com/opensandbox-group/OpenSandbox)：面向智能体运行环境的可扩展沙箱基础设施
@@ -611,12 +612,13 @@
 
 界面、设计系统、可视化、客户端开发与交互工具。
 
-共 28 项。
+共 29 项。
 
 - [a2ui-project/a2ui](https://github.com/a2ui-project/a2ui)：供代理生成可更新用户界面的声明式协议与渲染库
+- [addyosmani/web-quality-skills](https://github.com/addyosmani/web-quality-skills)：基于 Lighthouse 与浏览器测量优化网页性能、无障碍和搜索可见性的智能体技能集
 - [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui)：连接智能体与前端应用、支持用户交互的 AG-UI 协议与工具
 - [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design)：以网页生成原型、幻灯片与动画的设计技能
-- [andreknieriem/open-headunit](https://github.com/andreknieriem/open-headunit)：用于显示 Android Auto 界面的车机应用
+- [andreknieriem/open-headunit](https://github.com/andreknieriem/open-headunit)：将 Android 设备作为 Android Auto 接收端，并提供实验性 Apple CarPlay 支持的车机应用
 - [AvroraCL/image-to-css-art](https://github.com/AvroraCL/image-to-css-art)：把参考图片离线转换为纯HTML与CSS插画的智能体插件
 - [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)：为多种编程智能体提供HTML与SVG图表设计的技能
 - [chenglou/pretext](https://github.com/chenglou/pretext)：用于文本尺寸测量和页面布局的开源工具
@@ -705,7 +707,7 @@
 
 课程、教程、书籍、资源清单、面试与工程知识。
 
-共 77 项。
+共 78 项。
 
 - [0voice/expert_readed_books](https://github.com/0voice/expert_readed_books)：面向工程师整理计算机、软件、数学、创业与思想类推荐书目
 - [7487/chinatextbook](https://github.com/7487/chinatextbook)：汇集小学至大学阶段 PDF 教材的资源仓库
@@ -729,6 +731,7 @@
 - [cs341-illinois/coursebook](https://github.com/cs341-illinois/coursebook)：伊利诺伊大学系统编程入门课程的开源教材
 - [CyC2018/CS-Notes](https://github.com/CyC2018/CS-Notes)：覆盖算法、操作系统、网络与系统设计的面试笔记
 - [DataExpert-io/data-engineer-handbook](https://github.com/DataExpert-io/data-engineer-handbook)：汇集数据工程知识、工具与课程链接的学习手册
+- [datawhalechina/dive-into-embodied-ai](https://github.com/datawhalechina/dive-into-embodied-ai)：串联机器人感知、决策、控制、仿真与真机实践的具身智能开源教程
 - [DreambigOu/ELI5](https://github.com/DreambigOu/ELI5)：根据受众调整措辞、语气与类比的解释型智能体技能
 - [Dujltqzv/Some-Many-Books](https://github.com/Dujltqzv/Some-Many-Books)：个人收藏书籍与电子书下载信息的资源清单
 - [elder-plinius/CL4R1T4S](https://github.com/elder-plinius/CL4R1T4S)：收集多个人工智能产品所称泄露的系统提示词
@@ -738,7 +741,7 @@
 - [golang-china/gopl-zh](https://github.com/golang-china/gopl-zh)：《Go语言圣经》的中文翻译与学习资料
 - [googlesamples/mlkit](https://github.com/googlesamples/mlkit)：展示安卓与苹果平台机器学习接口用法的示例应用
 - [GorvGoyl/Clone-Wars](https://github.com/GorvGoyl/Clone-Wars)：整理热门网站开源复刻项目、演示与技术栈的资源集
-- [HenryNdubuaku/maths-cs-ai-compendium](https://github.com/HenryNdubuaku/maths-cs-ai-compendium)：涵盖数学、计算机与机器学习的直觉式教材
+- [HenryNdubuaku/intelligent-systems-compendium](https://github.com/HenryNdubuaku/intelligent-systems-compendium)：涵盖数学、计算机与机器学习的直觉式教材
 - [hkproj/transformer-from-scratch-notes](https://github.com/hkproj/transformer-from-scratch-notes)：配合注意力机制与 Transformer 视频课程的学习笔记
 - [hoochanlon/fq-book](https://github.com/hoochanlon/fq-book)：讲解代理、隧道、VPN及网络封锁原理的技术书籍
 - [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac)：按类别整理macOS应用与软件的资源目录
@@ -790,13 +793,14 @@
 
 生活信息、娱乐、游戏及其他非核心技术用途。
 
-共 35 项。
+共 36 项。
 
 - [able8/weread-hot-booklists](https://github.com/able8/weread-hot-booklists)：整理微信读书热门书单、排行榜与笔记的项目
 - [AZeC4/TelegramGroup](https://github.com/AZeC4/TelegramGroup)：整理 Telegram 群组、频道与机器人链接的导航集合
 - [BryceYuuu/RUN](https://github.com/BryceYuuu/RUN)：汇集海外移居地区与路径信息的中文手册
 - [eternity4719/HowToLiveBetter](https://github.com/eternity4719/HowToLiveBetter)：涵盖健康、财务、法律与生活规划的资料指南
 - [exposir/supernatural_tianya](https://github.com/exposir/supernatural_tianya)：保存天涯帖子《中国有没有调查异事件的官方机构？》的阅读资料
+- [fancydirty/mediary-scout](https://github.com/fancydirty/mediary-scout)：通过智能体自动追更影视、整理多网盘媒体库并提供播放器接入的自托管工具
 - [Gar-b-age/CookLikeHOC](https://github.com/Gar-b-age/CookLikeHOC)：依据老乡鸡公开菜品报告整理的非官方烹饪资料
 - [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv)：通过 Wi-Fi 精简 Android TV 或 Google TV 预装服务并替换电视启动器的工具
 - [Guovin/iptv-api](https://github.com/Guovin/iptv-api)：自动采集、校验和测速并输出电视直播源的工具
