@@ -20,6 +20,7 @@ A selection of **merged pull requests**, focused on correctness, compatibility, 
 | **PR-Agent** | Fixed inline-comment line resolution in the Bitbucket Cloud and Server providers, preserving the existing integer-line path. | [#3136](https://github.com/The-PR-Agent/pr-agent/pull/3136) |
 | **OpenSandbox** | Bounded readiness-polling sleeps by the remaining timeout budget in the Go, JavaScript, and Kotlin SDKs; added regression coverage. | [Go #1744](https://github.com/opensandbox-group/OpenSandbox/pull/1744) · [JS #1745](https://github.com/opensandbox-group/OpenSandbox/pull/1745) · [Kotlin #1747](https://github.com/opensandbox-group/OpenSandbox/pull/1747) |
 | **OPA Gatekeeper** | Fixed startup failures when running only the status operation by separating validation and status controller setup. | [#4780](https://github.com/open-policy-agent/gatekeeper/pull/4780) |
+| **Loom** | Made `code.impact` and `code.test_gate` report stale compiler-index seed files when analysis could rely on an outdated graph. | [#3242](https://github.com/ClickHouse/loom/pull/3242) |
 | **Reticle** | Added a byte limit to the offline event queue and preserved Git-tracked saved flows during deduplication. | [Queue #2417](https://github.com/reticlehq/reticle/pull/2417) · [Flows #2386](https://github.com/reticlehq/reticle/pull/2386) |
 | **ToolHive** | Fixed `thv run` so the custom CA, JWKS token file, and HTTP opt-in flags reach the OIDC validator. | [#6529](https://github.com/stacklok/toolhive/pull/6529) |
 | **ArcadeDB** | Fixed cluster failover to try other replicas when a topology refresh fails, keeping the last valid routing state. | [#11349](https://github.com/ArcadeData/arcadedb/pull/11349) |
@@ -36,6 +37,10 @@ A selection of **merged pull requests**, focused on correctness, compatibility, 
 Workspace templates for **Claude Code** and **Codex CLI**, with separate layouts for agent instructions, MCP setup, and shell-driven coding loops.
 
 The repository keeps the two toolchains separate: `cc/` for Claude Code and `codex/` for Codex CLI.
+
+### [EwokOS VM Images](https://github.com/7487/ewokos-vm-images)
+
+Community VM image releases based on [MisaZhu/ewokos](https://github.com/MisaZhu/ewokos), with ARM64 desktop, ARM64 console, and x86-64 PC packages, QEMU launchers, and checksums. [Release v2026.12.05](https://github.com/7487/ewokos-vm-images/releases/tag/v2026.12.05)
 
 ## How I approach engineering
 
