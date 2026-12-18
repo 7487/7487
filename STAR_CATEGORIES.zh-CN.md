@@ -1,10 +1,10 @@
 # GitHub Stars 分类索引
 
-更新日期：2026-12-11（Asia/Shanghai）
+更新日期：2026-12-18（Asia/Shanghai）
 
-共收录 **742** 个公开 Star 仓库，分为 **11** 类，其中 **3** 项标记为待复核。每个仓库仅归入一个主分类。
+共收录 **762** 个公开 Star 仓库，分为 **11** 类，其中 **3** 项标记为待复核。每个仓库仅归入一个主分类。
 
-分类基线建立于2026-10-08。本次沿用同一套11类，以仓库ID逐项核对：新增25项，本次公开Stars列表不再出现1项，改名或迁移3项，归档状态变化2项。依据README与仓库内容调整0项主分类，更新5项已有简介，解除0项待复核标记，保留3项待复核。历史更早的分类文件未恢复。
+分类基线建立于2026-10-08。本次沿用同一套11类，以仓库ID逐项核对：新增20项，本次公开Stars列表不再出现0项，改名或迁移2项，归档状态变化0项。依据README与仓库内容调整0项主分类，更新4项已有简介，解除0项待复核标记，保留3项待复核。历史更早的分类文件未恢复。
 
 范围与方法：以 [GitHub 公开 Stars API](https://api.github.com/users/7487/starred?per_page=100) 的分页结果为准，根据仓库名称、公开描述、主题标签及部分 README 判断主要用途。公开 API 不包含不可公开读取的 Star 仓库。分类和简介用于导航，不代表安全性、质量或合规背书。
 
@@ -12,17 +12,17 @@
 
 ## 分类导航
 
-- [Agent框架与自动化](#agents)：75 项
-- [AI编程与开发工具](#coding)：118 项
-- [模型训练与推理](#models)：54 项
+- [Agent框架与自动化](#agents)：76 项
+- [AI编程与开发工具](#coding)：121 项
+- [模型训练与推理](#models)：56 项
 - [检索、记忆与数据](#retrieval)：49 项
-- [图像、视频与语音](#media)：89 项
-- [AI应用与效率工具](#apps)：105 项
-- [后端、云与基础设施](#backend)：53 项
-- [前端、设计与客户端](#frontend)：31 项
-- [网络、安全与逆向](#security)：53 项
-- [学习、教程与资料](#learning)：79 项
-- [生活、娱乐与其他](#life)：36 项
+- [图像、视频与语音](#media)：91 项
+- [AI应用与效率工具](#apps)：108 项
+- [后端、云与基础设施](#backend)：54 项
+- [前端、设计与客户端](#frontend)：32 项
+- [网络、安全与逆向](#security)：56 项
+- [学习、教程与资料](#learning)：81 项
+- [生活、娱乐与其他](#life)：38 项
 
 待复核项在各分类中以“待复核”标出，保留临时归类并说明原因。
 
@@ -31,7 +31,7 @@
 
 通用智能体框架、运行时、编排、工具协议与自动化。
 
-共 75 项。
+共 76 项。
 
 - [2FastLabs/agent-squad](https://github.com/2FastLabs/agent-squad)：用于管理多个智能体与复杂对话的编排框架
 - [666ghj/MiroFish](https://github.com/666ghj/MiroFish)：结合多智能体模拟与知识图谱的群体智能预测引擎
@@ -47,6 +47,7 @@
 - [browserbase/skills](https://github.com/browserbase/skills)：提供浏览器访问能力的官方代理技能集合
 - [BuilderIO/agent-native](https://github.com/BuilderIO/agent-native)：用于构建智能体应用的开发框架
 - [bytedance/deer-flow](https://github.com/bytedance/deer-flow)：结合沙箱、记忆与子智能体执行长程任务的框架
+- [commaai/openpilot](https://github.com/commaai/openpilot)：面向机器人的操作系统，主要用于为兼容车型提供驾驶辅助功能
 - [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)：以插件体系组织功能的DeepSeek智能体运行框架
 - [dzhng/deep-research](https://github.com/dzhng/deep-research)：结合搜索、网页抓取与语言模型的迭代式研究智能体
 - [EvoMap/evolver](https://github.com/EvoMap/evolver)：以基因、胶囊和事件记录智能体自我演进的引擎
@@ -114,7 +115,7 @@
 
 编程助手、代码审查、测试、代码理解及开发工作流。
 
-共 118 项。
+共 121 项。
 
 - [abhigyanpatwari/GitNexus](https://github.com/abhigyanpatwari/GitNexus)：无需独立服务器的代码智能分析引擎
 - [abi/screenshot-to-code](https://github.com/abi/screenshot-to-code)：将界面截图转换为 HTML、React 或 Vue 代码的工具
@@ -155,9 +156,8 @@
 - [ding113/claude-code-hub](https://github.com/ding113/claude-code-hub)：支持负载均衡、用户管理与统计的编程模型代理服务
 - [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios)：为 Claude Code 配置多角色 Agent 与技能协作的游戏开发工作流
 - [dotnet/skills](https://github.com/dotnet/skills)：辅助代理开发 .NET 与 C# 项目的技能集
-- [e2e-inc/e2e](https://github.com/e2e-inc/e2e)：面向网页与移动应用的端到端测试框架
-- [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything)：将代码库转为可搜索、浏览和提问的交互知识图谱
-- [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything)：定位程序性能热点，辅助编程智能体将热点函数移植到 Rust 并验证行为一致的优化工具
+- [e2e-inc/e2e](https://github.com/e2e-inc/e2e)：结合自然语言步骤、元素定位与断言的端到端测试框架，覆盖网页、移动端和桌面应用
+- [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything)：分析慢命令的性能热点，在独立副本中比较优化方案并报告耗时与内存变化
 - [EvoMap/evolver-codex-plugin](https://github.com/EvoMap/evolver-codex-plugin)：为Codex桌面端提供自我演进工作流与MCP桥接的插件
 - [eze-is/web-access](https://github.com/eze-is/web-access)：为 Claude Code 提供多通道联网与浏览器能力的技能
 - [firecrawl/open-lovable](https://github.com/firecrawl/open-lovable)：将网站克隆并重建为现代 React 应用的工具
@@ -168,6 +168,7 @@
 - [garrytan/gstack](https://github.com/garrytan/gstack)：面向 Claude Code 的开发、设计、发布与测试工具集
 - [ghostty-org/ghostty](https://github.com/ghostty-org/ghostty)：采用原生界面与图形加速的跨平台终端模拟器
 - [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli)：将 Gemini 智能体引入终端的开源命令行工具
+- [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)：为编程助手提供使用 Gemini API 和 SDK 开发模型与智能体应用的技能集
 - [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)：将代码库及配套文档解析为可查询知识图谱的代码理解工具
 - [harshkedia177/axon](https://github.com/harshkedia177/axon)：将代码库建立为知识图谱并通过MCP及命令行查询的工具
 - [huggingface/ml-intern](https://github.com/huggingface/ml-intern)：曾用于机器学习代码研究与开发的代理，现已停止维护（已归档）
@@ -176,6 +177,7 @@
 - [JetBrains/thinkrail](https://github.com/JetBrains/thinkrail)：集成 Pi 编程 Agent 与技能工作流的轻量 IDE
 - [jlcodes99/cockpit-tools](https://github.com/jlcodes99/cockpit-tools)：提供多种AI开发工具账号切换、配额与实例管理的应用
 - [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman)：通过精简回复与工具输出、提供本地代理来减少编程智能体上下文开销的工具与技能
+- [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything)：将代码库转为可搜索、浏览和提问的交互知识图谱
 - [kunchenguid/gnhf](https://github.com/kunchenguid/gnhf)：持续迭代、验证并提交改动的编程代理编排工具
 - [langchain-ai/openwiki](https://github.com/langchain-ai/openwiki)：为代码库编写和维护智能体文档的命令行工具
 - [LB623/no-negative-echo](https://github.com/LB623/no-negative-echo)：引导Codex按最终结果生成标题、注释及提交说明的技能
@@ -197,6 +199,7 @@
 - [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh)：用于管理 zsh 配置、插件与主题的社区框架
 - [openai/codex](https://github.com/openai/codex)：在终端运行的轻量人工智能编程代理
 - [openai/codex-plugin-cc](https://github.com/openai/codex-plugin-cc)：在 Claude Code 中调用 Codex 审查或委派任务的插件
+- [openai/plugins](https://github.com/openai/plugins)：汇集 Codex 插件示例，展示如何组织技能、工具连接、命令和钩子
 - [openai/skills](https://github.com/openai/skills)：面向Codex的技能目录与资源集合
 - [openai/symphony](https://github.com/openai/symphony)：将项目任务转为隔离自主实现流程的编程编排工具
 - [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands)：用于人工智能驱动软件开发的开源智能体项目
@@ -234,13 +237,14 @@
 - [xtool-org/xtool](https://github.com/xtool-org/xtool)：通过SwiftPM跨平台构建和部署iOS应用的开发工具
 - [yhan219/navicat_reset_mac](https://github.com/yhan219/navicat_reset_mac)：用于重置 macOS 版 Navicat 试用期的脚本（已归档）
 - [zai-org/ZCode](https://github.com/zai-org/ZCode)：Z.ai提供的可扩展编程智能体运行框架
+- [Zaneris/passenger](https://github.com/Zaneris/passenger)：面向 C# 与 .NET 的跨平台开发环境，集成回退调试、热重载、性能分析和界面预览
 
 <a id="models"></a>
 ## 模型训练与推理
 
 模型、训练与微调、推理引擎、评测、算子与性能优化。
 
-共 54 项。
+共 56 项。
 
 - [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)：根据本机硬件判断模型运行适配性的命令行工具
 - [antirez/ds4](https://github.com/antirez/ds4)：面向多种图形计算后端的 DeepSeek 本地推理引擎
@@ -280,7 +284,7 @@
 - [ml-explore/mlx](https://github.com/ml-explore/mlx)：针对Apple芯片设计的机器学习数组计算框架
 - [modular/modular](https://github.com/modular/modular)：包含MAX与Mojo语言的AI计算平台
 - [nelson-liu/lost-in-the-middle](https://github.com/nelson-liu/lost-in-the-middle)：研究语言模型长上下文使用方式的代码与数据
-- [nicedreamzapp/claude-code-local](https://github.com/nicedreamzapp/claude-code-local)：在苹果芯片本地提供兼容编程代理的语言模型服务
+- [nicedreamzapp/claude-code-local](https://github.com/nicedreamzapp/claude-code-local)：在 macOS、Linux 和 Windows 上运行本地语言模型，供 Claude Code 接续编程任务
 - [Niko1221/Strata](https://github.com/Niko1221/Strata)：在消费级硬件本地运行多种 AI 模型，并提供聊天、编程与图像交互的推理引擎
 - [NVIDIA/Megatron-LM](https://github.com/NVIDIA/Megatron-LM)：面向大规模 Transformer 训练的研究框架
 - [ollama/ollama](https://github.com/ollama/ollama)：用于本地运行与管理多种大语言模型的工具
@@ -292,9 +296,11 @@
 - [spcl/graph-of-thoughts](https://github.com/spcl/graph-of-thoughts)：通过图结构组织语言模型思考过程的研究实现
 - [unslothai/unsloth](https://github.com/unslothai/unsloth)：用于本地运行、训练与微调语言模型和扩散模型的工具及界面
 - [vllm-project/vllm](https://github.com/vllm-project/vllm)：面向大语言模型的高吞吐、低显存开销推理与服务引擎
+- [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend)：为 vLLM 提供华为昇腾硬件适配，支持在昇腾设备上运行大模型推理服务
 - [X-PLUG/WritingBench](https://github.com/X-PLUG/WritingBench)：用于评测大语言模型生成式写作能力的基准
 - [ymcui/Chinese-LLaMA-Alpaca](https://github.com/ymcui/Chinese-LLaMA-Alpaca)：提供中文 LLaMA 与 Alpaca 模型及本地训练部署的项目
 - [ymcui/Chinese-LLaMA-Alpaca-2](https://github.com/ymcui/Chinese-LLaMA-Alpaca-2)：支持中文与长上下文的 LLaMA-2 和 Alpaca-2 模型项目
+- [zju3dv/INTACT-JEPA](https://github.com/zju3dv/INTACT-JEPA)：研究如何让世界模型从目标意图直接学习动作，减少控制过程中的搜索
 - [zmzhouXJTU/CreditCard_Fraud_Detection](https://github.com/zmzhouXJTU/CreditCard_Fraud_Detection)：使用逻辑回归、采样与模型评估实现信用卡欺诈检测的机器学习示例
 
 <a id="retrieval"></a>
@@ -359,11 +365,11 @@
 
 图像生成、视频制作、语音识别与合成、多模态媒体处理。
 
-共 89 项。
+共 91 项。
 
 - [3b1b/manim](https://github.com/3b1b/manim)：用于制作数学讲解动画的视频动画引擎
 - [abus-aikorea/voice-pro](https://github.com/abus-aikorea/voice-pro)：整合语音合成、声音克隆与音频处理的网页界面
-- [anhao/ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh)：提供中文标注的 AI 创作姿势参考图片与静态图库
+- [anhao/ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh)：整合姿势、服装和人像参考库的 AI 角色合成工作台，并提供 ComfyUI 节点
 - [Anil-matcha/Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI)：整合多种生成模型的自托管图像与视频工作室
 - [anomalyco/hex](https://github.com/anomalyco/hex)：在 macOS、Windows 与 Linux 上本地运行的语音听写工具
 - [armory3d/armory](https://github.com/armory3d/armory)：面向三维绘画与纹理制作的图形创作工具
@@ -371,6 +377,7 @@
 - [ATH-MaaS/Pixelle-Video](https://github.com/ATH-MaaS/Pixelle-Video)：整合图像生成与语音合成的自动短视频引擎
 - [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui)：用于 Stable Diffusion 图像生成的网页界面
 - [averygan/reclip](https://github.com/averygan/reclip)：支持网页界面和自托管的视频下载工具
+- [azakhary/humanoit](https://github.com/azakhary/humanoit)：支持体型与面部雕刻、发丝梳理、服装设计和动画制作的三维角色编辑器
 - [blender/blender](https://github.com/blender/blender)：Blender三维建模、动画与渲染项目的官方镜像
 - [browser-use/video-use](https://github.com/browser-use/video-use)：让编程代理执行视频编辑任务的工具
 - [calderbuild/agentcut](https://github.com/calderbuild/agentcut)：由六个专业智能体协作生成视频的制作流程
@@ -380,6 +387,7 @@
 - [datascale-ai/opentalking](https://github.com/datascale-ai/opentalking)：支持实时对话、私有部署与模型替换的数字人框架
 - [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)：支持声音克隆、配音与转写的本地语音工作室
 - [donghaozhang/video-agent-skill](https://github.com/donghaozhang/video-agent-skill)：用于视频生成与处理的 Python 命令行工具包
+- [doorlessai/stickman-video-director](https://github.com/doorlessai/stickman-video-director)：将脚本制作成带配音、字幕与音效的火柴人动画视频的智能体技能
 - [duixcom/Duix-Avatar](https://github.com/duixcom/Duix-Avatar)：支持离线视频生成与数字人克隆的开源工具包
 - [earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad)：为智能体提供文本生成CAD模型的能力
 - [EasyDarwin/EasyDarwin](https://github.com/EasyDarwin/EasyDarwin)：支持流转发、管理与负载分配的开源视频流服务器
@@ -409,7 +417,6 @@
 - [JohnHeibel/PDoomVideo](https://github.com/JohnHeibel/PDoomVideo)：使用Claude制作音乐视频的源代码项目
 - [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video)：逐镜头分析视频制作方式并输出 VIDEO.md 拆解与复刻说明的智能体技能
 - [JunkFood02/Seal](https://github.com/JunkFood02/Seal)：基于 yt-dlp 的 Android 音视频下载应用
-- [kaomei/stickman-video-director](https://github.com/kaomei/stickman-video-director)：将脚本制作成带配音、字幕与音效的火柴人动画视频的智能体技能
 - [kornia/kornia](https://github.com/kornia/kornia)：基于 PyTorch 的可微图像处理与几何计算机视觉库
 - [Kruk2/jasna](https://github.com/Kruk2/jasna)：使用 GPU 对视频和图像中的马赛克区域进行修复的工具
 - [linyqh/NarratoAI](https://github.com/linyqh/NarratoAI)：利用大语言模型进行视频解说和自动剪辑的工具
@@ -443,6 +450,7 @@
 - [supertone-oss-archive/supertonic](https://github.com/supertone-oss-archive/supertonic)：通过 ONNX 在设备本地运行的多语言语音合成工具（已归档）
 - [vibe-motion/skills](https://github.com/vibe-motion/skills)：用于程序化动画、品牌动效和视频渲染的智能体技能集
 - [waooAI/waoowaoo](https://github.com/waooAI/waoowaoo)：覆盖分镜与制作流程的智能体影视生产平台
+- [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)：为智能体提供三维实体建模能力的 Rust 引擎，支持命令行和 MCP 接口
 - [xiaoyaDev/xiaoya-alist](https://github.com/xiaoyaDev/xiaoya-alist)：整合小雅 Alist、Emby 与媒体元数据管理的安装工具
 - [yihui-dev/awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos)：汇集Claude生成视频案例、提示词与复刻演示的项目
 - [YouMind-OpenLab/awesome-gpt-image-2](https://github.com/YouMind-OpenLab/awesome-gpt-image-2)：收集带预览图与多语言说明的图像生成提示词
@@ -456,7 +464,7 @@
 
 面向使用者的AI应用、个人助理、办公与效率工具。
 
-共 105 项。
+共 108 项。
 
 - [027xiguapi/code-box](https://github.com/027xiguapi/code-box)：辅助博客文章导出、代码复制与页面清理的插件
 - [77AutumN/Intel_Briefing](https://github.com/77AutumN/Intel_Briefing)：跟踪科技热点、产品趋势和学术进展的情报聚合系统
@@ -538,6 +546,7 @@
 - [peazip/PeaZip](https://github.com/peazip/PeaZip)：支持多种压缩格式、加密及分卷的跨平台文件管理工具
 - [permissionlesstech/bitchat](https://github.com/permissionlesstech/bitchat)：基于蓝牙网状网络进行去中心化通信的聊天应用
 - [PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)：集成聊天、图像视频生成与编程智能体的本地桌面 AI 工作室
+- [qingjian-team/qingjian](https://github.com/qingjian-team/qingjian)：支持拼音、双拼与五笔，在设备上完成整句输入、纠错和学习的跨平台智能输入法
 - [qusong0627/QuantMind](https://github.com/qusong0627/QuantMind)：集成因子挖掘、模型训练、回测与交易的多市场量化平台
 - [Raphire/Win11Debloat](https://github.com/Raphire/Win11Debloat)：用于清理预装应用与调整Windows设置的PowerShell脚本
 - [rediumvex/viral-hooks-skill](https://github.com/rediumvex/viral-hooks-skill)：为短视频脚本提供开场文案公式的代理技能
@@ -547,6 +556,7 @@
 - [schollz/croc](https://github.com/schollz/croc)：用于电脑之间点对点安全传输文件的工具
 - [shengjidaguai-china/goutoujunshi](https://github.com/shengjidaguai-china/goutoujunshi)：提供情绪梳理、关系分析与行动建议的 Codex 恋爱咨询技能
 - [shy3130/tick-stock-panel](https://github.com/shy3130/tick-stock-panel)：支持大模型策略定制的股票筛选、监控与回测台
+- [SirilLM/siri-llm](https://github.com/SirilLM/siri-llm)：将 Siri 的通用问答与绘图请求接入用户自选的大模型
 - [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF)：提供编辑、转换、合并与识别功能的 PDF 应用
 - [suversal/WrapPin](https://github.com/suversal/WrapPin)：用于iOS设备虚拟定位与步行路线测试的工具
 - [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents)：利用多代理语言模型进行金融交易研究的框架
@@ -561,6 +571,7 @@
 - [we-promise/sure](https://github.com/we-promise/sure)：用于管理个人财务、账户与收支的开源应用
 - [yacuo/check-cc](https://github.com/yacuo/check-cc)：检测 Claude 运行环境并分析账号风险
 - [yf0522/ai-companion-runtime](https://github.com/yf0522/ai-companion-runtime)：结合提醒、防诈骗与家属升级处理的养老陪伴系统
+- [yikart/AiToEarn](https://github.com/yikart/AiToEarn)：通过 AI 助手为创作者提供内容制作、多平台发布、互动和变现管理
 - [Zackriya-Solutions/meetily](https://github.com/Zackriya-Solutions/meetily)：支持本地转写、说话人识别与摘要的会议助手
 - [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis)：结合行情与新闻生成股票分析并定时推送的系统
 
@@ -569,7 +580,7 @@
 
 后端框架、数据库、云平台、部署、运维及分布式系统。
 
-共 53 项。
+共 54 项。
 
 - [agent-substrate/substrate](https://github.com/agent-substrate/substrate)：基于Kubernetes管理智能体沙箱及其生命周期的运行系统
 - [ai-openshell/openshell](https://github.com/ai-openshell/openshell)：面向自主AI智能体的安全私有运行环境
@@ -592,6 +603,7 @@
 - [fastapi/fastapi](https://github.com/fastapi/fastapi)：基于 Python 类型提示构建 Web API 的 FastAPI 框架
 - [floci-io/floci](https://github.com/floci-io/floci)：用于本地开发与测试的 AWS 云服务模拟器
 - [getarcaneapp/arcane](https://github.com/getarcaneapp/arcane)：通过 Web 界面管理 Docker 容器、镜像与 Compose 应用的工具
+- [gofiber/fiber](https://github.com/gofiber/fiber)：借鉴 Express 接口设计的 Go Web 框架，用于构建 HTTP 服务和 API
 - [grafana/loki](https://github.com/grafana/loki)：面向云原生环境的日志聚合、存储与查询系统
 - [haradakashiwa/ternssh](https://github.com/haradakashiwa/ternssh)：可部署在Cloudflare Workers上的网页SSH工具
 - [leaningtech/webvm](https://github.com/leaningtech/webvm)：基于 WebAssembly 在网页中运行虚拟机的项目
@@ -630,7 +642,7 @@
 
 界面、设计系统、可视化、客户端开发与交互工具。
 
-共 31 项。
+共 32 项。
 
 - [a2ui-project/a2ui](https://github.com/a2ui-project/a2ui)：供代理生成可更新用户界面的声明式协议与渲染库
 - [addyosmani/web-quality-skills](https://github.com/addyosmani/web-quality-skills)：基于 Lighthouse 与浏览器测量优化网页性能、无障碍和搜索可见性的智能体技能集
@@ -640,6 +652,7 @@
 - [AvroraCL/image-to-css-art](https://github.com/AvroraCL/image-to-css-art)：把参考图片离线转换为纯HTML与CSS插画的智能体插件
 - [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)：为多种编程智能体提供HTML与SVG图表设计的技能
 - [chenglou/pretext](https://github.com/chenglou/pretext)：用于文本尺寸测量和页面布局的开源工具
+- [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams)：使用 Rust 和 GPUI 构建的原生 Microsoft Teams 聊天客户端
 - [flutter/flutter](https://github.com/flutter/flutter)：面向移动、桌面与网页的跨平台应用开发框架
 - [galaxy-s10/billd-desk](https://github.com/galaxy-s10/billd-desk)：基于 WebRTC 的跨平台远程桌面控制与游戏串流客户端
 - [google-labs-code/design.md](https://github.com/google-labs-code/design.md)：向编程代理描述视觉风格与设计系统的格式规范
@@ -669,11 +682,13 @@
 
 网络连接与代理、安全检测、隐私保护和逆向分析。
 
-共 53 项。
+共 56 项。
 
 - [aceberg/WatchYourLAN](https://github.com/aceberg/WatchYourLAN)：提供通知、历史记录与Grafana导出的轻量网络IP扫描器
 - [achillean/shodan-python](https://github.com/achillean/shodan-python)：用于访问Shodan服务的官方Python客户端库
 - [antoniaci/blackbird](https://github.com/antoniaci/blackbird)：通过用户名与邮箱搜索社交网络账号的公开情报工具
+- [aquasecurity/trivy](https://github.com/aquasecurity/trivy)：扫描容器、代码仓库、Kubernetes 和云环境中的漏洞、配置错误与敏感信息，并生成软件物料清单
+- [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)：支持自托管和多种模型的自动化渗透测试系统，按证据整理安全发现
 - [bannedbook/fanqiang](https://github.com/bannedbook/fanqiang)：收集代理工具与科学上网相关资源的仓库
 - [BigBodyCobain/Shadowbroker](https://github.com/BigBodyCobain/Shadowbroker)：聚合航空器、卫星与地震等公开情报的监测界面
 - [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)：用于红队与渗透测试流程的自主安全智能体
@@ -701,6 +716,7 @@
 - [martin-olivier/airgorah](https://github.com/martin-olivier/airgorah)：用于无线网络安全审计的图形化软件
 - [MDX-Tom/gpt-instruct](https://github.com/MDX-Tom/gpt-instruct)：针对GPT与Codex的越狱提示词及测试资料包
 - [Mebus/cupp](https://github.com/Mebus/cupp)：生成常见用户口令候选字典的安全测试工具
+- [Minglink/dsh-infinite-gen-n](https://github.com/Minglink/dsh-infinite-gen-n)：用于研究大模型提示词安全边界和多轮交互行为的 DeepSeek Harness 插件
 - [morluto/rea](https://github.com/morluto/rea)：利用智能体分析应用行为及原生二进制的逆向工具
 - [mubeng/mubeng](https://github.com/mubeng/mubeng)：用于代理可用性检测与IP轮换的工具
 - [mukul975/Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills)：按安全框架组织的网络安全代理技能集合
@@ -730,7 +746,7 @@
 
 课程、教程、书籍、资源清单、面试与工程知识。
 
-共 79 项。
+共 81 项。
 
 - [0voice/expert_readed_books](https://github.com/0voice/expert_readed_books)：面向工程师整理计算机、软件、数学、创业与思想类推荐书目
 - [7487/chinatextbook](https://github.com/7487/chinatextbook)：汇集小学至大学阶段 PDF 教材的资源仓库
@@ -768,6 +784,7 @@
 - [HenryNdubuaku/intelligent-systems-compendium](https://github.com/HenryNdubuaku/intelligent-systems-compendium)：涵盖数学、计算机与机器学习的直觉式教材
 - [hkproj/transformer-from-scratch-notes](https://github.com/hkproj/transformer-from-scratch-notes)：配合注意力机制与 Transformer 视频课程的学习笔记
 - [hoochanlon/fq-book](https://github.com/hoochanlon/fq-book)：讲解代理、隧道、VPN及网络封锁原理的技术书籍
+- [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course)：以构建论文研究助手为例，讲解检索增强生成系统的开发与生产实践
 - [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac)：按类别整理macOS应用与软件的资源目录
 - [jivoi/awesome-osint](https://github.com/jivoi/awesome-osint)：汇集公开来源情报调查工具与网站的资源清单
 - [jsbaan/transformer-from-scratch](https://github.com/jsbaan/transformer-from-scratch)：用于教学的 Transformer 实现，包含文档与测试
@@ -795,6 +812,7 @@
 - [shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code)：从零构建轻量 Claude Code 式执行框架的教程
 - [shenjy06/bookstore](https://github.com/shenjy06/bookstore)：汇集编程、算法、架构与技术写作等学习资料
 - [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)：收集代理、技能与检索增强应用的开源案例
+- [sindresorhus/awesome](https://github.com/sindresorhus/awesome)：按主题汇集各领域的精选资源清单，便于查找工具、项目与学习资料
 - [Sniper1211/engineering-cybernetics-blog](https://github.com/Sniper1211/engineering-cybernetics-blog)：记录工程控制论学习与人工智能应用的博客
 - [swufe-xiongmin/free_premium_ai](https://github.com/swufe-xiongmin/free_premium_ai)：收集可免费使用的AI模型与平台的资源目录
 - [taishan1994/langchain-learning](https://github.com/taishan1994/langchain-learning)：包含源码解读、中文模型使用与示例的 LangChain 笔记
@@ -817,7 +835,7 @@
 
 生活信息、娱乐、游戏及其他非核心技术用途。
 
-共 36 项。
+共 38 项。
 
 - [able8/weread-hot-booklists](https://github.com/able8/weread-hot-booklists)：整理微信读书热门书单、排行榜与笔记的项目
 - [AZeC4/TelegramGroup](https://github.com/AZeC4/TelegramGroup)：整理 Telegram 群组、频道与机器人链接的导航集合
@@ -829,6 +847,7 @@
 - [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv)：通过 Wi-Fi 精简 Android TV 或 Google TV 预装服务并替换电视启动器的工具
 - [Guovin/iptv-api](https://github.com/Guovin/iptv-api)：自动采集、校验和测速并输出电视直播源的工具
 - [HEJustinSun/my-girlfriend-jingtian-latex](https://github.com/HEJustinSun/my-girlfriend-jingtian-latex)：名为《我的女友景甜》的XeLaTeX排版工程
+- [horizon-rust/horizon](https://github.com/horizon-rust/horizon)：用 Rust 重写 Minecraft 26.3 的体素游戏项目
 - [iv-org/invidious](https://github.com/iv-org/invidious)：可替代YouTube官方界面的视频浏览前端
 - [jhaizhou-ops/S2Arm](https://github.com/jhaizhou-ops/S2Arm)：通过 ARM64 重编译在苹果设备及 Android 测试版运行自有 Switch 游戏的工具
 - [laoma528/awesome-zhuiju-free](https://github.com/laoma528/awesome-zhuiju-free)：收录影视网站、应用、字幕、直播与相关项目的追剧资源指南
@@ -853,5 +872,6 @@
 - [ShameCom/ShameCom](https://github.com/ShameCom/ShameCom)：收集校园招聘相关公司负面经历的求职参考仓库
 - [silverlight6/TFTMuZeroAgent](https://github.com/silverlight6/TFTMuZeroAgent)：面向云顶之弈游戏的AI项目
 - [tmk/USB2USB_Converter](https://github.com/tmk/USB2USB_Converter)：基于TMK固件的USB键盘协议转换器
+- [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)：跨平台成人内容聚合客户端，支持多种媒体的搜索、阅读、播放与订阅
 - [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code)：由智能体自动维护、用于展示 Claw Code 项目历史的代码展品
 - [youweijinjin/giffgaff](https://github.com/youweijinjin/giffgaff)：整理 giffgaff 使用注意事项与常见问题的指南
