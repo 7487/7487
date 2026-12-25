@@ -1,10 +1,10 @@
 # GitHub Stars 分类索引
 
-更新日期：2026-12-18（Asia/Shanghai）
+更新日期：2026-12-25（Asia/Shanghai）
 
-共收录 **762** 个公开 Star 仓库，分为 **11** 类，其中 **3** 项标记为待复核。每个仓库仅归入一个主分类。
+共收录 **790** 个公开 Star 仓库，分为 **11** 类，其中 **3** 项标记为待复核。每个仓库仅归入一个主分类。
 
-分类基线建立于2026-10-08。本次沿用同一套11类，以仓库ID逐项核对：新增20项，本次公开Stars列表不再出现0项，改名或迁移2项，归档状态变化0项。依据README与仓库内容调整0项主分类，更新4项已有简介，解除0项待复核标记，保留3项待复核。历史更早的分类文件未恢复。
+分类基线建立于2026-10-08。本次沿用同一套11类，以仓库ID逐项核对：新增28项，本次公开Stars列表不再出现0项，改名或迁移1项，归档状态变化0项。依据README与仓库内容调整1项主分类，更新8项已有简介，解除0项待复核标记，保留3项待复核。历史更早的分类文件未恢复。
 
 范围与方法：以 [GitHub 公开 Stars API](https://api.github.com/users/7487/starred?per_page=100) 的分页结果为准，根据仓库名称、公开描述、主题标签及部分 README 判断主要用途。公开 API 不包含不可公开读取的 Star 仓库。分类和简介用于导航，不代表安全性、质量或合规背书。
 
@@ -12,15 +12,15 @@
 
 ## 分类导航
 
-- [Agent框架与自动化](#agents)：76 项
-- [AI编程与开发工具](#coding)：121 项
-- [模型训练与推理](#models)：56 项
-- [检索、记忆与数据](#retrieval)：49 项
-- [图像、视频与语音](#media)：91 项
-- [AI应用与效率工具](#apps)：108 项
-- [后端、云与基础设施](#backend)：54 项
-- [前端、设计与客户端](#frontend)：32 项
-- [网络、安全与逆向](#security)：56 项
+- [Agent框架与自动化](#agents)：78 项
+- [AI编程与开发工具](#coding)：125 项
+- [模型训练与推理](#models)：59 项
+- [检索、记忆与数据](#retrieval)：52 项
+- [图像、视频与语音](#media)：93 项
+- [AI应用与效率工具](#apps)：112 项
+- [后端、云与基础设施](#backend)：55 项
+- [前端、设计与客户端](#frontend)：36 项
+- [网络、安全与逆向](#security)：61 项
 - [学习、教程与资料](#learning)：81 项
 - [生活、娱乐与其他](#life)：38 项
 
@@ -31,7 +31,7 @@
 
 通用智能体框架、运行时、编排、工具协议与自动化。
 
-共 76 项。
+共 78 项。
 
 - [2FastLabs/agent-squad](https://github.com/2FastLabs/agent-squad)：用于管理多个智能体与复杂对话的编排框架
 - [666ghj/MiroFish](https://github.com/666ghj/MiroFish)：结合多智能体模拟与知识图谱的群体智能预测引擎
@@ -45,7 +45,6 @@
 - [apache/maka](https://github.com/apache/maka)：完整记录执行过程的本地优先智能体工作区
 - [browser-use/browser-harness](https://github.com/browser-use/browser-harness)：让编程智能体操作已登录 Chrome 的浏览器执行工具，现已集成到 Browser Use 引擎
 - [browserbase/skills](https://github.com/browserbase/skills)：提供浏览器访问能力的官方代理技能集合
-- [BuilderIO/agent-native](https://github.com/BuilderIO/agent-native)：用于构建智能体应用的开发框架
 - [bytedance/deer-flow](https://github.com/bytedance/deer-flow)：结合沙箱、记忆与子智能体执行长程任务的框架
 - [commaai/openpilot](https://github.com/commaai/openpilot)：面向机器人的操作系统，主要用于为兼容车型提供驾驶辅助功能
 - [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)：以插件体系组织功能的DeepSeek智能体运行框架
@@ -55,6 +54,7 @@
 - [FoundationAgents/OpenManus](https://github.com/FoundationAgents/OpenManus)：支持语言模型接入与浏览器自动化的通用智能体项目
 - [freestylefly/openclaw-wechat](https://github.com/freestylefly/openclaw-wechat)：用于连接 OpenClaw 与个人微信的集成工具
 - [gongzhang9396-ui/engineering-cybernetics](https://github.com/gongzhang9396-ui/engineering-cybernetics)：将反馈、误差控制和恢复策略用于 AI 智能体的工程控制论技能集
+- [google-research/harness2](https://github.com/google-research/harness2)：让智能体在新任务中迭代优化提示词、工具、记忆与编排方式的研究框架
 - [google/ax](https://github.com/google/ax)：Google提供的智能体编排运行时
 - [google/skills](https://github.com/google/skills)：面向Google产品与技术的智能体技能集合
 - [h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura)：面向人工智能代理与网页采集的无界面浏览器
@@ -77,6 +77,7 @@
 - [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)：跨社交平台与网页检索并综合摘要的智能体技能
 - [mvschwarz/openrig](https://github.com/mvschwarz/openrig)：将多种编程智能体组织为共享上下文的持久团队
 - [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)：面向个人使用的 Hermes 开源智能体项目
+- [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)：在隔离设备上操作桌面、浏览器与终端的计算机使用智能体和命令行工具
 - [onehumanbeing/esp32-iphone-agent](https://github.com/onehumanbeing/esp32-iphone-agent)：结合ESP32、屏幕投送与USB输入让视觉智能体操作iPhone
 - [openclaw/mcporter](https://github.com/openclaw/mcporter)：通过TypeScript调用MCP服务或将其封装为命令行的工具
 - [openclaw/openclaw](https://github.com/openclaw/openclaw)：面向跨系统与跨平台任务执行的个人智能体项目
@@ -89,6 +90,7 @@
 - [ruvnet/ruflo](https://github.com/ruvnet/ruflo)：支持群体代理协作、自主流程与记忆的运行框架
 - [SakanaAI/AI-Scientist-v2](https://github.com/SakanaAI/AI-Scientist-v2)：通过智能体树搜索执行自动化科研发现的项目
 - [shareAI-lab/Kode-CLI](https://github.com/shareAI-lab/Kode-CLI)：面向个人与计算机任务执行的通用命令行智能体
+- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)：提供可复用的智能体技能，支持在本地检索、选择技能并预览执行计划
 - [simular-ai/Agent-S](https://github.com/simular-ai/Agent-S)：使代理通过计算机界面执行任务的开放框架
 - [strands-agents/harness-sdk](https://github.com/strands-agents/harness-sdk)：用于构建和控制生产级智能体运行框架的SDK
 - [tanweai/pua](https://github.com/tanweai/pua)：通过高压力角色提示提高代理主动性的技能
@@ -115,8 +117,9 @@
 
 编程助手、代码审查、测试、代码理解及开发工作流。
 
-共 121 项。
+共 125 项。
 
+- [1jehuang/jcode](https://github.com/1jehuang/jcode)：使用 Rust 构建、面向多智能体协作开发的编程工具
 - [abhigyanpatwari/GitNexus](https://github.com/abhigyanpatwari/GitNexus)：无需独立服务器的代码智能分析引擎
 - [abi/screenshot-to-code](https://github.com/abi/screenshot-to-code)：将界面截图转换为 HTML、React 或 Vue 代码的工具
 - [actions/checkout](https://github.com/actions/checkout)：在自动化工作流中检出代码仓库的操作组件
@@ -128,6 +131,7 @@
 - [anomalyco/opencode](https://github.com/anomalyco/opencode)：开源的 AI 编程智能体 OpenCode
 - [anthropics/claude-code](https://github.com/anthropics/claude-code)：在终端理解代码并执行开发任务的Claude编程工具
 - [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official)：由 Anthropic 维护的 Claude Code 插件目录
+- [anthropics/rattle](https://github.com/anthropics/rattle)：采用依赖类型、支持从源程序到可执行代码正确性验证的实验性编程语言
 - [astral-sh/uv](https://github.com/astral-sh/uv)：使用 Rust 编写的 Python 软件包与项目管理器
 - [AsyncFuncAI/deepwiki-open](https://github.com/AsyncFuncAI/deepwiki-open)：为GitHub等代码托管平台仓库生成AI知识文档的工具
 - [AsyncFuncAI/grok-wiki](https://github.com/AsyncFuncAI/grok-wiki)：通过本地命令行智能体为代码库生成带源码引用的技术 Wiki 与架构地图
@@ -142,7 +146,7 @@
 - [Cocoon-AI/architecture-diagram-generator](https://github.com/Cocoon-AI/architecture-diagram-generator)：将系统架构生成独立网页或矢量图的代理技能
 - [CodeGraphContext/CodeGraphContext](https://github.com/CodeGraphContext/CodeGraphContext)：将本地代码索引至图数据库并提供AI上下文的MCP工具
 - [coder/coder](https://github.com/coder/coder)：面向开发者和智能体的远程开发环境平台
-- [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale)：使用 Rust 编写的开源终端编程代理
+- [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale)：使用 Rust 编写、支持在桌面和终端协调多个智能体执行开发任务的编程助手
 - [Codium-ai/AlphaCodium](https://github.com/Codium-ai/AlphaCodium)：基于流程工程方法进行代码生成的论文实现
 - [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph)：随代码变化同步并供编程代理查询的代码知识图谱
 - [crisxuan/codex-usage](https://github.com/crisxuan/codex-usage)：根据本地日志生成 Codex 令牌使用量报告
@@ -167,6 +171,7 @@
 - [FSoft-AI4Code/CodeWiki](https://github.com/FSoft-AI4Code/CodeWiki)：面向多语言代码仓库生成结构化项目文档的框架
 - [garrytan/gstack](https://github.com/garrytan/gstack)：面向 Claude Code 的开发、设计、发布与测试工具集
 - [ghostty-org/ghostty](https://github.com/ghostty-org/ghostty)：采用原生界面与图形加速的跨平台终端模拟器
+- [golang/go](https://github.com/golang/go)：Go 语言的官方实现，包含编译器、运行时、标准库与开发工具
 - [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli)：将 Gemini 智能体引入终端的开源命令行工具
 - [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)：为编程助手提供使用 Gemini API 和 SDK 开发模型与智能体应用的技能集
 - [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)：将代码库及配套文档解析为可查询知识图谱的代码理解工具
@@ -199,6 +204,7 @@
 - [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh)：用于管理 zsh 配置、插件与主题的社区框架
 - [openai/codex](https://github.com/openai/codex)：在终端运行的轻量人工智能编程代理
 - [openai/codex-plugin-cc](https://github.com/openai/codex-plugin-cc)：在 Claude Code 中调用 Codex 审查或委派任务的插件
+- [openai/jillclimb](https://github.com/openai/jillclimb)：使用安全 Rust 实现、支持版本化状态快照的实验性 JavaScript 引擎
 - [openai/plugins](https://github.com/openai/plugins)：汇集 Codex 插件示例，展示如何组织技能、工具连接、命令和钩子
 - [openai/skills](https://github.com/openai/skills)：面向Codex的技能目录与资源集合
 - [openai/symphony](https://github.com/openai/symphony)：将项目任务转为隔离自主实现流程的编程编排工具
@@ -208,7 +214,7 @@
 - [pierridotite/mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers)：让智能体在 iOS 与 Android 设备或模拟器中探索应用并报告流程和界面问题的测试工具
 - [pingdotgg/t3code](https://github.com/pingdotgg/t3code)：通过桌面、网页与手机界面控制本机 AI 编程 Agent 的工作台
 - [qunqin24/Pulse](https://github.com/qunqin24/Pulse)：在macOS屏幕边缘监控多种AI编程工具使用额度的应用
-- [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code)：在终端中执行代码编写与开发任务的开源 AI 编程 Agent
+- [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code)：支持终端、编辑器、桌面、浏览器和聊天入口的多模型编程智能体
 - [SAILResearch/AgenticSZZ](https://github.com/SAILResearch/AgenticSZZ)：用时序知识图谱与代理定位引入缺陷提交的研究实现
 - [sanyuan0704/sanyuan-skills](https://github.com/sanyuan0704/sanyuan-skills)：覆盖设计原则、安全与性能的代码审查技能
 - [shadcn/improve](https://github.com/shadcn/improve)：让高能力模型审查代码库并生成供其他模型执行的改进计划
@@ -244,7 +250,7 @@
 
 模型、训练与微调、推理引擎、评测、算子与性能优化。
 
-共 56 项。
+共 59 项。
 
 - [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)：根据本机硬件判断模型运行适配性的命令行工具
 - [antirez/ds4](https://github.com/antirez/ds4)：面向多种图形计算后端的 DeepSeek 本地推理引擎
@@ -255,6 +261,7 @@
 - [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer)：面向 DeepSeek 模型的大规模高性能推理框架
 - [deepseek-ai/DeepSeek-R1](https://github.com/deepseek-ai/DeepSeek-R1)：包含强化学习推理模型与蒸馏模型的 DeepSeek-R1 项目
 - [deepseek-ai/DeepSeek-V3](https://github.com/deepseek-ai/DeepSeek-V3)：采用混合专家结构的 DeepSeek-V3 语言模型项目
+- [dmlc/xgboost](https://github.com/dmlc/xgboost)：支持单机与分布式训练的梯度提升树库，提供 Python、R 和 Java 等语言接口
 - [EleutherAI/lm-evaluation-harness](https://github.com/EleutherAI/lm-evaluation-harness)：用于语言模型少样本任务评测的开源框架
 - [FlashML-org/FreeToken](https://github.com/FlashML-org/FreeToken)：面向桌面硬件运行大型模型的本地推理与模型服务引擎
 - [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp)：使用 C 和 C++ 实现大语言模型推理的项目
@@ -282,11 +289,13 @@
 - [microsoft/agent-lightning](https://github.com/microsoft/agent-lightning)：用于训练智能体并结合强化学习的开源框架
 - [microsoft/BitNet](https://github.com/microsoft/BitNet)：面向一比特大语言模型的官方推理框架
 - [ml-explore/mlx](https://github.com/ml-explore/mlx)：针对Apple芯片设计的机器学习数组计算框架
+- [mlflow/mlflow](https://github.com/mlflow/mlflow)：跟踪机器学习实验、评估模型和智能体并监控线上 AI 应用的工程平台
 - [modular/modular](https://github.com/modular/modular)：包含MAX与Mojo语言的AI计算平台
 - [nelson-liu/lost-in-the-middle](https://github.com/nelson-liu/lost-in-the-middle)：研究语言模型长上下文使用方式的代码与数据
 - [nicedreamzapp/claude-code-local](https://github.com/nicedreamzapp/claude-code-local)：在 macOS、Linux 和 Windows 上运行本地语言模型，供 Claude Code 接续编程任务
 - [Niko1221/Strata](https://github.com/Niko1221/Strata)：在消费级硬件本地运行多种 AI 模型，并提供聊天、编程与图像交互的推理引擎
 - [NVIDIA/Megatron-LM](https://github.com/NVIDIA/Megatron-LM)：面向大规模 Transformer 训练的研究框架
+- [NVlabs/Skill2Env](https://github.com/NVlabs/Skill2Env)：将智能体技能转换为可用于强化学习的 Harbor 格式终端任务
 - [ollama/ollama](https://github.com/ollama/ollama)：用于本地运行与管理多种大语言模型的工具
 - [open-compass/opencompass](https://github.com/open-compass/opencompass)：覆盖多种模型与知识、推理等任务的大模型评测平台
 - [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino)：优化深度学习模型并在 CPU、GPU 与 NPU 等硬件上部署推理的 OpenVINO 工具包
@@ -308,7 +317,7 @@
 
 搜索、RAG、Agent记忆、知识库、数据集与数据处理。
 
-共 49 项。
+共 52 项。
 
 - [AhmadIbrahiim/Website-downloader](https://github.com/AhmadIbrahiim/Website-downloader)：下载网站源码、脚本、样式与图片资源的工具
 - [AkariAsai/OpenScholar](https://github.com/AkariAsai/OpenScholar)：通过检索增强语言模型综合科学文献的研究实现
@@ -325,13 +334,13 @@
 - [docling-project/docling](https://github.com/docling-project/docling)：将多种文档解析转换为生成式人工智能数据
 - [eclipse-rdf4j/rdf4j](https://github.com/eclipse-rdf4j/rdf4j)：用于 Java 语义数据处理、查询与存储的 RDF 框架
 - [elastic/elasticsearch](https://github.com/elastic/elasticsearch)：提供分布式全文搜索与数据检索的 Elasticsearch 搜索引擎
-- [finvfamily/finshare](https://github.com/finvfamily/finshare)：面向Python的金融市场数据获取工具库
 - [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)：为智能体提供网页抓取、提取和搜索能力的工具
 - [garrytan/gbrain](https://github.com/garrytan/gbrain)：为多个 Agent 提供带来源的事实存储、修订与检索的持久记忆系统
 - [guangxiangdebizi/FinanceMCP](https://github.com/guangxiangdebizi/FinanceMCP)：通过MCP向语言模型提供行情、新闻及统计等金融数据
 - [hasaneyldrm/exercises-dataset](https://github.com/hasaneyldrm/exercises-dataset)：包含动作演示、肌群器械与多语言说明的健身数据集
 - [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom)：在送入语言模型前压缩工具输出与检索上下文
 - [hindsightai/hindsight](https://github.com/hindsightai/hindsight)：面向智能体、可持续学习的记忆系统
+- [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core)：将知识打包为可验证的知识镜像，供智能体通过 MCP 在本地加载和共享
 - [holoviz/lumen](https://github.com/holoviz/lumen)：将自然语言转换为SQL、图表、仪表盘及报告的数据智能体框架
 - [infiniflow/ragflow](https://github.com/infiniflow/ragflow)：结合检索增强生成与智能体能力的上下文处理引擎
 - [ItzCrazyKns/Vane](https://github.com/ItzCrazyKns/Vane)：结合 AI 搜索与检索增强生成的开源回答引擎
@@ -341,9 +350,11 @@
 - [microsoft/markitdown](https://github.com/microsoft/markitdown)：将文件和办公文档转换为 Markdown 的工具
 - [NanmiCoder/MediaCrawler](https://github.com/NanmiCoder/MediaCrawler)：原多平台内容采集项目，作者已宣布永久停止维护并删除源代码（已归档）
 - [nashsu/llm_wiki](https://github.com/nashsu/llm_wiki)：将文档持续整理为相互关联知识库的桌面应用
+- [OpenBarter/finshare](https://github.com/OpenBarter/finshare)：面向Python的金融市场数据获取工具库
 - [opendatalab/MinerU](https://github.com/opendatalab/MinerU)：将复杂文档转换为模型可用的标记文本和结构化数据
 - [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf)：将 PDF 解析为人工智能数据并处理无障碍标记
 - [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)：为代理统一读取与搜索多个互联网内容平台
+- [pydantic/pydantic](https://github.com/pydantic/pydantic)：利用 Python 类型注解校验、解析和序列化结构化数据
 - [rag-web-ui/rag-web-ui](https://github.com/rag-web-ui/rag-web-ui)：基于检索增强生成技术的网页智能对话系统
 - [Rion-Wu-tech/wechat-intelligence-hub](https://github.com/Rion-Wu-tech/wechat-intelligence-hub)：提供微信聊天检索、简报与跟进追踪的本地优先系统
 - [run-llama/llama_index](https://github.com/run-llama/llama_index)：面向 AI 的文档处理与检索增强应用平台
@@ -354,6 +365,7 @@
 - [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)：记录、压缩并检索 Agent 会话以提供跨会话持久记忆的插件
 - [tongyuantongyu/WebNovelCrawler](https://github.com/tongyuantongyu/WebNovelCrawler)：基于 Python 与 trio 的小说采集和电子书构建工具
 - [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai)：将网页抓取并转换为大模型可用 Markdown 的工具
+- [unitycatalog/unitycatalog](https://github.com/unitycatalog/unitycatalog)：统一管理和发现数据表、文件及 AI 模型等资产的开放式目录
 - [volcengine/OpenViking](https://github.com/volcengine/OpenViking)：统一代理记忆、知识检索与技能的上下文数据库
 - [wechat-article/wechat-article-exporter](https://github.com/wechat-article/wechat-article-exporter)：批量导出微信公众号文章、阅读量与评论数据
 - [withmarbleapp/os-taxonomy](https://github.com/withmarbleapp/os-taxonomy)：以 JSON 数据和先修关系图组织小学课程知识点的开放教育数据集
@@ -365,11 +377,11 @@
 
 图像生成、视频制作、语音识别与合成、多模态媒体处理。
 
-共 91 项。
+共 93 项。
 
 - [3b1b/manim](https://github.com/3b1b/manim)：用于制作数学讲解动画的视频动画引擎
 - [abus-aikorea/voice-pro](https://github.com/abus-aikorea/voice-pro)：整合语音合成、声音克隆与音频处理的网页界面
-- [anhao/ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh)：整合姿势、服装和人像参考库的 AI 角色合成工作台，并提供 ComfyUI 节点
+- [anhao/ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh)：整合角色设定图、姿势、服装和人像参考库的 AI 角色合成工作台，并提供 ComfyUI 节点
 - [Anil-matcha/Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI)：整合多种生成模型的自托管图像与视频工作室
 - [anomalyco/hex](https://github.com/anomalyco/hex)：在 macOS、Windows 与 Linux 上本地运行的语音听写工具
 - [armory3d/armory](https://github.com/armory3d/armory)：面向三维绘画与纹理制作的图形创作工具
@@ -396,6 +408,7 @@
 - [Faceplugin-ltd/Open-Source-Face-Recognition-SDK](https://github.com/Faceplugin-ltd/Open-Source-Face-Recognition-SDK)：在本地提供人脸检测、关键点、特征提取与相似度比对的识别工具包
 - [filliptm/ComfyUI_Fill-ChatterBox](https://github.com/filliptm/ComfyUI_Fill-ChatterBox)：为 ComfyUI 提供语音合成和声音克隆的扩展
 - [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)：收集图像生成提示词、案例及可复用技能的资料库
+- [google/GNM](https://github.com/google/GNM)：提供三维参数化人体模型与感知工具，首个模型用于表示头部形状和外观
 - [guanmo-ai/awesome-ai-motion](https://github.com/guanmo-ai/awesome-ai-motion)：收集动效、创意视频与交互艺术源码及提示词的资源库
 - [guillaumemeyer/watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover)：用于去除自有内容中AI水印的隐私优先应用
 - [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam)：基于单张图片进行实时换脸和视频生成的工具
@@ -419,6 +432,7 @@
 - [JunkFood02/Seal](https://github.com/JunkFood02/Seal)：基于 yt-dlp 的 Android 音视频下载应用
 - [kornia/kornia](https://github.com/kornia/kornia)：基于 PyTorch 的可微图像处理与几何计算机视觉库
 - [Kruk2/jasna](https://github.com/Kruk2/jasna)：使用 GPU 对视频和图像中的马赛克区域进行修复的工具
+- [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)：让编程智能体用代码制作产品发布短片与动态图形的工具
 - [linyqh/NarratoAI](https://github.com/linyqh/NarratoAI)：利用大语言模型进行视频解说和自动剪辑的工具
 - [lipku/LiveTalking](https://github.com/lipku/LiveTalking)：支持实时交互、口型同步与流式输出的数字人系统
 - [liuhaisi2026212-maker/taishang-laojun](https://github.com/liuhaisi2026212-maker/taishang-laojun)：为短视频创作提供选题、脚本、标题与复盘流程的 AI 技能
@@ -464,7 +478,7 @@
 
 面向使用者的AI应用、个人助理、办公与效率工具。
 
-共 108 项。
+共 112 项。
 
 - [027xiguapi/code-box](https://github.com/027xiguapi/code-box)：辅助博客文章导出、代码复制与页面清理的插件
 - [77AutumN/Intel_Briefing](https://github.com/77AutumN/Intel_Briefing)：跟踪科技热点、产品趋势和学术进展的情报聚合系统
@@ -487,6 +501,7 @@
 - [blader/humanizer](https://github.com/blader/humanizer)：用于减少文本中AI生成表达特征的写作技能
 - [block/buzz](https://github.com/block/buzz)：让人与 AI 智能体在共享频道中协作的自托管工作空间
 - [brianxiadong/auto-paper-digest](https://github.com/brianxiadong/auto-paper-digest)：跟踪论文、导入笔记并生成可搜索周报的自动化流程
+- [BuilderIO/agent-native](https://github.com/BuilderIO/agent-native)：通过智能体或社区扩展定制开源桌面应用，也提供构建此类应用的框架
 - [calcom/cal.diy](https://github.com/calcom/cal.diy)：提供预约与日程安排功能的开源基础设施
 - [CapeAga/bai-it](https://github.com/CapeAga/bai-it)：通过长句分块和语境词汇学习辅助英语阅读的扩展
 - [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops)：提供岗位搜索、简历匹配与申请跟踪的求职代理
@@ -494,11 +509,13 @@
 - [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills)：面向内容营销、搜索优化与增长的代理技能集
 - [CzzzzzzJ/mdldm-maitian](https://github.com/CzzzzzzJ/mdldm-maitian)：集中管理自媒体多平台发布与数据监控，并提供飞书通知和数据大屏
 - [d4rken-org/sdmaid-se](https://github.com/d4rken-org/sdmaid-se)：面向 Android 的系统清理与文件管理应用
-- [different-ai/openwork](https://github.com/different-ai/openwork)：基于opencode构建的Claude Cowork开源替代应用
+- [deskflow/deskflow](https://github.com/deskflow/deskflow)：让多台电脑共用一套键盘和鼠标的跨平台工具
+- [different-ai/openwork](https://github.com/different-ai/openwork)：基于 OpenCode 的跨平台桌面应用，让智能体处理本地文件并支持团队共享技能和工具
 - [dream-num/univer](https://github.com/dream-num/univer)：集成表格、文档、幻灯片及PDF的智能体办公运行时
 - [ent0n29/polybot](https://github.com/ent0n29/polybot)：研究预测市场策略及高频交易基础设施的项目
 - [ethanplusai/sellbird](https://github.com/ethanplusai/sellbird)：支持客户发现、邮箱核验、邮件撰写与回复处理的销售外联平台
 - [ever-co/gauzy](https://github.com/ever-co/gauzy)：集成客户、人力、项目与财务管理的企业管理平台
+- [fastrepl/anarlog](https://github.com/fastrepl/anarlog)：优先在本地保存会议记录、无需机器人加入会议的 AI 笔记应用
 - [Fincept-Corporation/FinceptTerminal](https://github.com/Fincept-Corporation/FinceptTerminal)：提供金融市场分析、投资研究与经济数据的终端应用
 - [freqtrade/freqtrade](https://github.com/freqtrade/freqtrade)：用于加密货币策略自动交易的开源机器人
 - [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app)：用于社交媒体内容规划和发布排期的开源工具
@@ -549,6 +566,7 @@
 - [qingjian-team/qingjian](https://github.com/qingjian-team/qingjian)：支持拼音、双拼与五笔，在设备上完成整句输入、纠错和学习的跨平台智能输入法
 - [qusong0627/QuantMind](https://github.com/qusong0627/QuantMind)：集成因子挖掘、模型训练、回测与交易的多市场量化平台
 - [Raphire/Win11Debloat](https://github.com/Raphire/Win11Debloat)：用于清理预装应用与调整Windows设置的PowerShell脚本
+- [Ray-lea/Argus](https://github.com/Ray-lea/Argus)：使用 Rust 和 GPUI Kit 构建的 Windows 任务管理器，用于查看进程与系统资源
 - [rediumvex/viral-hooks-skill](https://github.com/rediumvex/viral-hooks-skill)：为短视频脚本提供开场文案公式的代理技能
 - [Rukafuu/LiraVtuber](https://github.com/Rukafuu/LiraVtuber)：结合语音、记忆、虚拟形象与桌面工具的虚拟助手
 - [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk)：支持自托管的跨平台远程桌面与控制应用
@@ -580,7 +598,7 @@
 
 后端框架、数据库、云平台、部署、运维及分布式系统。
 
-共 54 项。
+共 55 项。
 
 - [agent-substrate/substrate](https://github.com/agent-substrate/substrate)：基于Kubernetes管理智能体沙箱及其生命周期的运行系统
 - [ai-openshell/openshell](https://github.com/ai-openshell/openshell)：面向自主AI智能体的安全私有运行环境
@@ -596,6 +614,7 @@
 - [cloudflare/quiche](https://github.com/cloudflare/quiche)：使用Rust实现的QUIC传输协议与HTTP/3库
 - [coollabsio/coolify](https://github.com/coollabsio/coolify)：在自有服务器上部署网站、数据库与应用的自托管 PaaS 平台
 - [cordiverse/cordis](https://github.com/cordiverse/cordis)：以插件组合和生命周期管理组织应用的 JavaScript 元框架
+- [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)：面向 AI 训练和推理工作负载的高性能分布式文件系统
 - [DigitalPlatDev/FreeDomain](https://github.com/DigitalPlatDev/FreeDomain)：提供域名注册与实用 DNS 学习资源的项目
 - [dockur/windows](https://github.com/dockur/windows)：用于在 Docker 容器内运行 Windows 的项目
 - [dotnet/aspnetcore](https://github.com/dotnet/aspnetcore)：用于构建跨平台云端Web应用的ASP.NET Core框架
@@ -642,7 +661,7 @@
 
 界面、设计系统、可视化、客户端开发与交互工具。
 
-共 32 项。
+共 36 项。
 
 - [a2ui-project/a2ui](https://github.com/a2ui-project/a2ui)：供代理生成可更新用户界面的声明式协议与渲染库
 - [addyosmani/web-quality-skills](https://github.com/addyosmani/web-quality-skills)：基于 Lighthouse 与浏览器测量优化网页性能、无障碍和搜索可见性的智能体技能集
@@ -653,6 +672,7 @@
 - [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)：为多种编程智能体提供HTML与SVG图表设计的技能
 - [chenglou/pretext](https://github.com/chenglou/pretext)：用于文本尺寸测量和页面布局的开源工具
 - [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams)：使用 Rust 和 GPUI 构建的原生 Microsoft Teams 聊天客户端
+- [electron/electron](https://github.com/electron/electron)：使用 JavaScript、HTML 和 CSS 构建跨平台桌面应用的框架
 - [flutter/flutter](https://github.com/flutter/flutter)：面向移动、桌面与网页的跨平台应用开发框架
 - [galaxy-s10/billd-desk](https://github.com/galaxy-s10/billd-desk)：基于 WebRTC 的跨平台远程桌面控制与游戏串流客户端
 - [google-labs-code/design.md](https://github.com/google-labs-code/design.md)：向编程代理描述视觉风格与设计系统的格式规范
@@ -665,11 +685,14 @@
 - [lnkiai/m3e-canvas](https://github.com/lnkiai/m3e-canvas)：在浏览器绘制Material 3界面并生成编程提示词
 - [mbadolato/iTerm2-Color-Schemes](https://github.com/mbadolato/iTerm2-Color-Schemes)：面向多种终端模拟器的配色方案与主题集合
 - [meta/astryx](https://github.com/meta/astryx)：面向代理使用且可定制的开源设计系统
+- [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)：为 AI 助手提供跨平台界面设计、配色、排版与交互建议的技能
 - [Nutlope/hallmark](https://github.com/Nutlope/hallmark)：为编程 Agent 提供网页主题、界面设计与浏览器设计审查的技能
 - [pbakaus/impeccable](https://github.com/pbakaus/impeccable)：帮助AI开发工具改善界面设计的设计语言
 - [peetzweg/opendisplay](https://github.com/peetzweg/opendisplay)：将手机、平板或闲置电脑作为 Mac 或 Linux 扩展显示器的工具
 - [penpot/penpot](https://github.com/penpot/penpot)：面向产品团队协作的开源界面设计平台
 - [powerline/fonts](https://github.com/powerline/fonts)：为 Powerline 用户提供补丁字体的资源仓库
+- [solidjs/solid](https://github.com/solidjs/solid)：通过细粒度响应式更新构建交互界面的 JavaScript 库
+- [sveltejs/svelte](https://github.com/sveltejs/svelte)：将声明式组件编译为浏览器端代码的 Web 界面框架
 - [t3-oss/create-t3-app](https://github.com/t3-oss/create-t3-app)：通过交互式命令行创建类型安全的 Next.js 全栈应用
 - [thesysdev/openui](https://github.com/thesysdev/openui)：支持生成式用户界面的开放标准与前端工具
 - [tt-a1i/archify](https://github.com/tt-a1i/archify)：将想法、计划或代码库转换为交互式图表的智能体技能
@@ -682,10 +705,11 @@
 
 网络连接与代理、安全检测、隐私保护和逆向分析。
 
-共 56 项。
+共 61 项。
 
 - [aceberg/WatchYourLAN](https://github.com/aceberg/WatchYourLAN)：提供通知、历史记录与Grafana导出的轻量网络IP扫描器
 - [achillean/shodan-python](https://github.com/achillean/shodan-python)：用于访问Shodan服务的官方Python客户端库
+- [anthropics/sandbox-runtime](https://github.com/anthropics/sandbox-runtime)：通过操作系统限制进程的文件和网络访问，无需容器即可提供沙箱隔离
 - [antoniaci/blackbird](https://github.com/antoniaci/blackbird)：通过用户名与邮箱搜索社交网络账号的公开情报工具
 - [aquasecurity/trivy](https://github.com/aquasecurity/trivy)：扫描容器、代码仓库、Kubernetes 和云环境中的漏洞、配置错误与敏感信息，并生成软件物料清单
 - [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)：支持自托管和多种模型的自动化渗透测试系统，按证据整理安全发现
@@ -708,6 +732,7 @@
 - [Infisical/infisical](https://github.com/Infisical/infisical)：管理密钥、证书、访问权限与智能体凭据的安全平台
 - [joernio/joern](https://github.com/joernio/joern)：基于代码属性图分析多种语言与二进制的软件平台
 - [JustAResearcher/gpu-unlock-ada](https://github.com/JustAResearcher/gpu-unlock-ada)：研究并解锁部分 NVIDIA Ada GPU 张量运算限制的固件与内核工具
+- [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)：面向编程助手的网站接口分析工具，可生成带类型定义的 API 客户端
 - [kokiainet/anti-distill](https://github.com/kokiainet/anti-distill)：以隐藏核心知识为目的处理技能文件的反蒸馏工具
 - [Lakr233/vphone-cli](https://github.com/Lakr233/vphone-cli)：在Apple Silicon Mac运行虚拟iPhone的研究与调试工具
 - [laramies/theHarvester](https://github.com/laramies/theHarvester)：收集邮箱、子域名与名称等公开信息的情报工具
@@ -726,13 +751,16 @@
 - [NVIDIA/garak](https://github.com/NVIDIA/garak)：用于扫描大语言模型漏洞与安全风险的工具
 - [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector)：扫描 Agent 技能中的漏洞、提示注入、数据外传与供应链风险
 - [openai/codex-security](https://github.com/openai/codex-security)：用于发现、验证与修复代码安全漏洞的命令行工具及 TypeScript SDK
+- [openhackai/OpenHack](https://github.com/openhackai/OpenHack)：用于组织渗透测试与安全评估任务的开源智能体框架
 - [paramiko/paramiko](https://github.com/paramiko/paramiko)：以 Python 原生实现 SSHv2 协议的连接库
 - [pookjw/HermesEnabler](https://github.com/pookjw/HermesEnabler)：在受支持的 Apple Watch 上启用 Hermès 表盘的系统功能解锁工具
-- [QAQLeonard/a7c2-tools](https://github.com/QAQLeonard/a7c2-tools)：为 Sony A7C II 固件 2.01 扩展创意外观、电子快门声与竖屏显示的桌面工具
+- [pydantic/monty](https://github.com/pydantic/monty)：用 Rust 实现的轻量 Python 沙箱，用于隔离运行 AI 生成的代码
+- [QAQLeonard/a7c2-tools](https://github.com/QAQLeonard/a7c2-tools)：在 Windows 和 macOS 上为索尼 A7C II 定制固件、创意外观、快门声与拍摄信息显示
 - [ruvnet/RuView](https://github.com/ruvnet/RuView)：从无线网络信号推断空间、存在与生命体征的信息（待复核：主要用途是无线感知，也可归物联网应用，暂归网络类）
 - [scrapfly/Antibot-Detector](https://github.com/scrapfly/Antibot-Detector)：检测反机器人系统、验证码与浏览器指纹技术的工具
 - [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock)：按用户名跨社交网络查找账号的开源情报工具
 - [smicallef/spiderfoot](https://github.com/smicallef/spiderfoot)：自动收集公开情报并分析威胁与攻击面的工具
+- [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red)：面向 Claude 的红队安全评估技能集合
 - [soxoj/maigret](https://github.com/soxoj/maigret)：通过用户名跨网站收集账号信息的开源情报工具
 - [szkane/ClashRuleSet](https://github.com/szkane/ClashRuleSet)：面向AI服务、教育应用及开发下载的Clash分流规则
 - [usestrix/strix](https://github.com/usestrix/strix)：使用人工智能代理发现与修复应用漏洞的测试工具
@@ -847,14 +875,14 @@
 - [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv)：通过 Wi-Fi 精简 Android TV 或 Google TV 预装服务并替换电视启动器的工具
 - [Guovin/iptv-api](https://github.com/Guovin/iptv-api)：自动采集、校验和测速并输出电视直播源的工具
 - [HEJustinSun/my-girlfriend-jingtian-latex](https://github.com/HEJustinSun/my-girlfriend-jingtian-latex)：名为《我的女友景甜》的XeLaTeX排版工程
-- [horizon-rust/horizon](https://github.com/horizon-rust/horizon)：用 Rust 重写 Minecraft 26.3 的体素游戏项目
+- [horizon-rust/horizon](https://github.com/horizon-rust/horizon)：使用 Rust 重写 Minecraft 的体素游戏项目
 - [iv-org/invidious](https://github.com/iv-org/invidious)：可替代YouTube官方界面的视频浏览前端
 - [jhaizhou-ops/S2Arm](https://github.com/jhaizhou-ops/S2Arm)：通过 ARM64 重编译在苹果设备及 Android 测试版运行自有 Switch 游戏的工具
 - [laoma528/awesome-zhuiju-free](https://github.com/laoma528/awesome-zhuiju-free)：收录影视网站、应用、字幕、直播与相关项目的追剧资源指南
 - [LibreSpark/LibreTV](https://github.com/LibreSpark/LibreTV)：支持Docker等部署方式的影视站点项目
 - [liketrek/TREK](https://github.com/liketrek/TREK)：支持协作地图、预算与行李清单的自托管旅行规划器
 - [limi124/shanshui-mingtang-fengshui-gis](https://github.com/limi124/shanshui-mingtang-fengshui-gis)：通过地形分析生成传统风水文化解读的地图平台
-- [lusfern/awesome-education](https://github.com/lusfern/awesome-education)：收集面向学生的软件与服务教育优惠
+- [lusfern/awesome-education](https://github.com/lusfern/awesome-education)：收集面向学生、教师与研究人员的软件和服务教育优惠
 - [M-Mono/Stories-about-Ming-Dynasty](https://github.com/M-Mono/Stories-about-Ming-Dynasty)：整理《明朝那些事儿》全七卷的阅读与排版资料
 - [Meloong-Git/PCL](https://github.com/Meloong-Git/PCL)：支持游戏下载与启动的 Minecraft 启动器 Plain Craft Launcher
 - [Minireel/HGhub](https://github.com/Minireel/HGhub)：通过插件接入内容来源，集中浏览、搜索、播放与管理个人片库的视频播放器
